@@ -93,7 +93,7 @@ main, .page, section, figure { min-width: 0; overflow-wrap: anywhere; }
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .toc .todo { display: block; padding: 12px; color: var(--muted); }
 .toc .todo { color: var(--muted); }
-.pid { display: inline-block; min-width: 3.2em; font: 600 .85rem ui-monospace, Consolas, monospace; color: var(--muted); }
+.pid { display: inline-block; min-width: 1.8em; font: 600 .85rem ui-monospace, Consolas, monospace; color: var(--muted); }
 
 .crumb { font-size: .9rem; color: var(--muted); margin: 0; }
 figure { margin: 1.2em 0; }
