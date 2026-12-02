@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATR 與移動停損｜台股技術分析圖解</title>
+<meta name="description" content="ATR 用來衡量股價平常的波動幅度，移動停損則把波動大小納入出場線的設定。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html" aria-current="page">基本術語</a>
+    <a href="../ind/index.html">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page term">
+  <p class="crumb"><a href="index.html">基本術語</a> › T30</p>
+  <h1>ATR 與移動停損</h1>
+  <p class="lead">ATR 用來衡量股價平常的波動幅度，移動停損則把波動大小納入出場線的設定。</p>
+<p class="formula">ATR＝最近 N 日真實區間的平均；移動停損線＝買進後最高價 − k × ATR</p>  <figure class="illus"><img class="fig sq" src="../img/terms/T30.png" width="1024" height="1024" loading="lazy" alt="ATR 與移動停損 插圖"></figure>
+  <section><p><strong>ATR</strong> 是平均真實區間，反映一檔股票平常一天可能上下晃動多少。ATR 數值越大，代表波動通常越大；它本身不判斷股價會漲還是會跌。</p>
+<p>真實區間除了看當天最高價與最低價的差距，也會把跳空缺口算進去，因此比只看單日高低價更能反映實際波動。</p>
+<p><strong>移動停損</strong> 是隨股價創高而上移的出場線，常見做法是用買進後最高價減掉 ATR 的倍數，k 常設在 2 到 3 之間。股價沒有創高時，停損線維持原位，不會因為股價下跌而往下調整。</p>
+<p>波動較大的股票，依 ATR 算出的停損距離會較寬，能減少正常震盪就碰到出場線的情況。若依規則以收盤跌破停損線出場，也要先確認自己採用的是最高價還是最高收盤價作為計算基準。</p>
+</section>
+  <section><h2>台股例子</h2><p>假設某公司買進後最高價來到 120 元，20 日 ATR 為 4 元，設定 k 為 3，移動停損線就是 120 − 3 × 4＝108 元。</p>
+<p>假設之後股價最高漲到 126 元，停損線會上移為 126 − 3 × 4＝114 元；若後來收盤為 113 元，便跌破這條依規則設定的停損線。</p>
+</section>
+  <section><h2>常見誤解</h2><ul><li>ATR 越大不代表股價一定偏多或偏空，它只表示價格的波動範圍變大。</li><li>移動停損線不是保證成交價，若股價跳空跌破，實際成交價格可能低於設定的停損線。</li><li>k 設為 2 或 3 不代表適合所有股票與所有期間，還要配合交易週期及個人可承受的波動檢視。</li></ul></section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="T29.html">← CANSLIM 與趨勢模板</a>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="T31.html">大盤濾網 →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

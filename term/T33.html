@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>回測用語｜台股技術分析圖解</title>
+<meta name="description" content="回測是用過去資料依固定規則模擬交易，並用多項指標檢查報酬、風險與成交條件。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html" aria-current="page">基本術語</a>
+    <a href="../ind/index.html">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page term">
+  <p class="crumb"><a href="index.html">基本術語</a> › T33</p>
+  <h1>回測用語</h1>
+  <p class="lead">回測是用過去資料依固定規則模擬交易，並用多項指標檢查報酬、風險與成交條件。</p>
+  <figure class="illus"><img class="fig sq" src="../img/terms/T33.png" width="1024" height="1024" loading="lazy" alt="回測用語 插圖"></figure>
+  <section><p>回測是把同一套進出規則套用到過去股價資料，依當時能取得的訊號模擬買賣，再統計策略表現。它只反映歷史資料下的結果，不能保證未來表現相同。</p>
+<p><strong>勝率</strong>是已完成交易中，賺錢交易筆數所占的比例。勝率高不一定代表整體獲利，還要看每筆平均賺多少與賠多少。</p>
+<p><strong>賠率</strong>是平均每筆獲利金額除以平均每筆虧損金額，用來比較獲利單與虧損單的大小。賠率大於 1，表示平均賺的金額高於平均賠的金額。</p>
+<p><strong>最大回撤</strong>是資產淨值從某個高點跌到後續低點時，出現過的最大跌幅。它可用來觀察策略在歷史上最差時，曾承受多大的帳面壓力。</p>
+<p><strong>MAR</strong>是年化報酬除以最大回撤，用報酬與最大跌幅一起衡量策略表現。在其他條件相近時，MAR 較高表示每承受一單位最大回撤所換得的年化報酬較多。</p>
+<p><strong>超額報酬</strong>是策略報酬扣掉同期比較基準後，多出來的部分；比較基準可用大盤或 0050。大盤上漲時策略有獲利，不一定表示策略表現優於持有比較基準。</p>
+<p><strong>樣本外</strong>是設計與調整規則時沒有用到的資料期間，留到規則定案後再檢驗。若樣本內表現很好、樣本外明顯變差，可能代表規則過度配合過去資料。</p>
+<p><strong>買得到口徑</strong>是指收盤後才知道訊號時，以隔天開盤價模擬成交；若股票一開盤就漲停而買不到，該筆不算成交。本站成本以來回 0.585%計算，包含手續費 0.1425%×2 與證交稅 0.3%，未計滑價。</p>
+</section>
+  <section><h2>台股例子</h2><p>假設某公司股票的策略完成 10 筆交易，其中 6 筆獲利、4 筆虧損，勝率是 60%。若獲利單合計賺 60 元、虧損單合計賠 40 元，平均每筆賺 10 元、平均每筆賠 10 元，賠率是 1；若策略報酬是 20%、同期 0050 報酬是 12%，超額報酬是 8%。</p>
+<p>假設某公司股票的策略資產年初為 100 元，先升到 150 元後跌至 120 元，年末仍是 120 元；最大回撤是 20%，全年年化報酬是 20%，MAR 是 1。若收盤後出現買進訊號，回測應以隔天開盤是否買得到來計算，不可直接當成收盤價成交。</p>
+</section>
+  <section><h2>常見誤解</h2><ul><li>勝率高不等於一定賺錢，少數幾筆較大的虧損，可能吃掉多數小額獲利。</li><li>回測成績好不等於未來必然有效，規則可能只是剛好符合過去行情，仍要觀察樣本外表現。</li><li>忽略交易成本、滑價或漲停買不到等限制，回測結果通常會比可實際執行的情況樂觀。</li></ul></section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="T32.html">← 主動式 ETF 每日持股揭露</a>  <a class="up" href="index.html">目錄</a>
+<span></span></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

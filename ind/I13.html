@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATR｜台股技術分析圖解</title>
+<meta name="description" content="衡量包含跳空的近期波動幅度，不能單靠它判斷漲跌方向。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html" aria-current="page">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">技術指標</a> › I13</p>
+  <h1>ATR</h1>
+  <p class="lead">衡量包含跳空的近期波動幅度，不能單靠它判斷漲跌方向。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I13_m.png" width="1080" height="1350"><img class="fig" src="../img/I13.png" width="1600" height="1000" loading="lazy" alt="ATR 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>平均真實區間（ATR）用來觀察一檔股票最近每天通常會波動多大，計算時也把跳空缺口納入。</p>
+<p>ATR 的數值單位和股價一樣，例如 ATR 為 3 元，表示近期每日的典型波動區間約是 3 元。它反映波動大小，不告訴你價格一定往上或往下。</p>
+</section>
+  <section><h2>怎麼算</h2><p><strong>真實區間</strong>（TR）取三者最大值：當日最高價−最低價、最高價與前一日收盤價的差距、最低價與前一日收盤價的差距。這樣遇到跳空開盤時，缺口也會計入波動。</p>
+<p>14 日 ATR＝TR 的 14 日平滑平均，常用來看近三週左右的波動變化。ATR 上升代表波動擴大，ATR 下降代表波動收斂。</p>
+<p>不同股價的 ATR 金額不能直接相比，可用 NATR14＝ATR14÷收盤價×100% 換成百分比。例如股價較高的股票，ATR 金額較大不一定代表波動更劇烈。</p>
+<p>本站挑實例用的條件：14 日標準化 ATR 不高於過去 60 日平均的 80%。之後 10 個交易日的平均真實區間至少為訊號日 ATR 的 1.5 倍，算波動擴張成功；若往後 20 日中最高 ATR 仍不超過訊號日的 1.1 倍，算失靈。</p>
+</section>
+  <section><h2>怎麼看</h2><p>ATR 持續往上，表示每日高低價或跳空的幅度正在放大；這可能是上漲加速，也可能是下跌加劇，要回頭看價格方向。</p>
+<p>ATR 走低通常代表盤勢收斂，價格可能在整理，也可能只是成交冷清。低波動是值得留意的狀態，不是行情即將發動的保證。</p>
+<p>可以把當日收盤變動和前一天 ATR 比較。若單日變動接近或超過平常一個 ATR，代表當天的價格移動相對近期慣性較大。</p>
+<p>用幾倍 ATR 描述價格距離，比直接說固定幾元更容易比較不同價位股票的波動尺度。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>ATR 放大不等於轉強。股價急跌、恐慌賣壓或跳空下挫，都會讓 ATR 快速升高。</p>
+<p>ATR 很低不代表很快會出現大行情，收斂狀態可能延續很久，尤其成交量不足時更常見。</p>
+<p>ATR 是根據過去資料平滑計算，突然出現大幅跳空或波動事件時，指標反應會落後。</p>
+<p>不要把某個 ATR 倍數當成不會被突破的界線，市場波動環境改變後，原本的尺度也可能失效。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>南亞科 2408</strong>　訊號日 2025-12-26
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I13_2408_20251226_m.png" width="1080" height="1350"><img class="fig" src="../ex/I13_2408_20251226.png" width="1600" height="1000" loading="lazy" alt="成功例 1：南亞科 2025-12-26"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+50.9%</dd></div><div><dt>外資近 20 日</dt><dd>−10,244 張</dd></div><div><dt>投信近 20 日</dt><dd>+11,006 張</dd></div><div><dt>融資近 20 日</dt><dd>+14.6%</dd></div><div><dt>最新月營收年增</dt><dd>+364.9%</dd></div><div><dt>近四季 EPS</dt><dd>-1.96 元</dd></div>  </dl>
+<p class="note">14 日標準化 ATR 落在自身 60 日均值的八成以下，先呈現低波動收斂。外資同期賣超、投信則明顯買超，融資增加，籌碼並不一致；月營收年增很高，但近四季 EPS 仍為負數。其後日內區間明顯放大，符合低波動後出現波動擴張的判定。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>台達電 2308</strong>　訊號日 2020-06-08
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I13_2308_20200608_m.png" width="1080" height="1350"><img class="fig" src="../ex/I13_2308_20200608.png" width="1600" height="1000" loading="lazy" alt="成功例 2：台達電 2020-06-08"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+18.2%</dd></div><div><dt>外資近 20 日</dt><dd>+6,935 張</dd></div><div><dt>投信近 20 日</dt><dd>+2,054 張</dd></div><div><dt>融資近 20 日</dt><dd>+14.5%</dd></div><div><dt>最新月營收年增</dt><dd>−0.5%</dd></div><div><dt>近四季 EPS</dt><dd>8.40 元</dd></div>  </dl>
+<p class="note">訊號出現前的標準化 ATR 偏低，價格處於相對平靜的波動環境。外資與投信同期都偏買，融資增加，但最新月營收年增接近持平。後續真實區間擴大，顯示 ATR 可用來辨認波動由收斂轉為活躍，並不等同於只靠營收判斷。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>鴻海 2317</strong>　訊號日 2021-07-23
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I13_2317_20210723_m.png" width="1080" height="1350"><img class="fig" src="../ex/I13_2317_20210723.png" width="1600" height="1000" loading="lazy" alt="失靈例：鴻海 2021-07-23"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>−5.9%</dd></div><div><dt>外資近 20 日</dt><dd>−33,109 張</dd></div><div><dt>投信近 20 日</dt><dd>−1,612 張</dd></div><div><dt>融資近 20 日</dt><dd>−5.1%</dd></div><div><dt>最新月營收年增</dt><dd>+11.4%</dd></div><div><dt>近四季 EPS</dt><dd>9.22 元</dd></div>  </dl>
+<p class="note">標準化 ATR 同樣低於自身 60 日均值的八成，表面上也屬於波動收斂。外資與投信同期皆賣超，融資減少，雖然月營收仍有年增、近四季 EPS 為正，但籌碼偏弱。往後 20 個交易日的 ATR 仍沒有明顯增加，教訓是低 ATR 只能描述當下平靜，不能預告一定會出現突破或大波動。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="I12.html">← CCI</a>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="I14.html">MA 包絡線 →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

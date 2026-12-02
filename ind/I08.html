@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成交量與均量｜台股技術分析圖解</title>
+<meta name="description" content="成交量看交易熱度，均量用來比較今天的量是否明顯放大。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html" aria-current="page">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">技術指標</a> › I08</p>
+  <h1>成交量與均量</h1>
+  <p class="lead">成交量看交易熱度，均量用來比較今天的量是否明顯放大。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I08_m.png" width="1080" height="1350"><img class="fig" src="../img/I08.png" width="1600" height="1000" loading="lazy" alt="成交量與均量 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>成交量是某個交易日成交的股數或張數，反映當天市場有多少交易活動；均量則是把最近幾天的成交量平均後，當作平常水準。</p>
+<p>每筆成交都有買方與賣方，量變大只代表交易更熱絡，不能單靠成交量判斷多空方向或交易者身分。</p>
+</section>
+  <section><h2>怎麼算</h2><p>n 日均量＝最近 n 個交易日成交量加總 ÷ n。常見週期有 5、10、20 日，天數越短越容易反映近期量能變化。</p>
+<p>當日量可以和當日均量、前一日均量或前一日成交量比較，但分母不同，量增倍數的意義也不同。收紅是收盤高於開盤，漲跌則要和前一日收盤比較，兩者不能混用。</p>
+<p>本站挑實例用的條件：今天收盤突破前 20 個交易日最高價、收紅，且成交量至少是截至前一天計算的 5 日均量 2 倍。訊號後 20 個交易日收盤報酬上漲 10% 以上算成功；若隔天收盤跌破訊號日最低價，且 20 個交易日收盤報酬不高於 −8% 則算失靈。</p>
+</section>
+  <section><h2>怎麼看</h2><p>股價突破整理區間時伴隨放量，表示參與交易增加；突破後的收盤表現是否符合預期，仍要另外確認。</p>
+<p>回檔時量縮可能是交易降溫，也可能是承接不足。價格是否守住原本區間或重要低點，比量縮本身更值得觀察。</p>
+<p>高檔出現大量 K 棒時，可把該根 K 棒的高低點當作後續觀察座標。價格先突破哪一端，才能提供較明確的方向資訊。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>放量上漲不等於特定人正在進貨，公開價量資料無法辨識買賣雙方的身分與意圖。</p>
+<p>相對前一天成交量增加 2 倍，和相對前一日 5 日均量增加 2 倍是不同條件，解讀前要先確認比較基準。</p>
+<p>低流動性股票可能因少數成交就出現很高的量比，這類倍數未必有代表性，還要留意成交值與價格位置。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>聯發科 2454</strong>　訊號日 2020-06-19
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I08_2454_20200619_m.png" width="1080" height="1350"><img class="fig" src="../ex/I08_2454_20200619.png" width="1600" height="1000" loading="lazy" alt="成功例 1：聯發科 2020-06-19"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+17.3%</dd></div><div><dt>外資近 20 日</dt><dd>+25,720 張</dd></div><div><dt>投信近 20 日</dt><dd>+4,446 張</dd></div><div><dt>融資近 20 日</dt><dd>+18.6%</dd></div><div><dt>最新月營收年增</dt><dd>+13.9%</dd></div><div><dt>近四季 EPS</dt><dd>16.16 元</dd></div>  </dl>
+<p class="note">訊號日收紅突破近 20 日高點，成交量明顯高於截至前一天的 5 日均量。外資與投信在此前 20 日都買超，融資餘額增加，最新月營收年增為正。訊號後 20 個交易日收盤報酬達本站成功門檻，籌碼與營收數字則是同期背景。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>欣興 3037</strong>　訊號日 2019-03-04
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I08_3037_20190304_m.png" width="1080" height="1350"><img class="fig" src="../ex/I08_3037_20190304.png" width="1600" height="1000" loading="lazy" alt="成功例 2：欣興 2019-03-04"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+26.7%</dd></div><div><dt>外資近 20 日</dt><dd>+20,161 張</dd></div><div><dt>投信近 20 日</dt><dd>+9,179 張</dd></div><div><dt>融資近 20 日</dt><dd>−19.4%</dd></div><div><dt>最新月營收年增</dt><dd>−0.4%</dd></div><div><dt>近四季 EPS</dt><dd>1.19 元</dd></div>  </dl>
+<p class="note">訊號日以放量收紅突破近期高點，成交值在市場中相對活躍。外資與投信在此前 20 日皆買超，融資餘額下降，最新月營收年增接近平盤且略為負值。訊號後 20 個交易日收盤報酬達本站成功門檻，法人買超與融資減少僅反映當時背景。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>鴻海 2317</strong>　訊號日 2018-06-07
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I08_2317_20180607_m.png" width="1080" height="1350"><img class="fig" src="../ex/I08_2317_20180607.png" width="1600" height="1000" loading="lazy" alt="失靈例：鴻海 2018-06-07"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>−11.8%</dd></div><div><dt>外資近 20 日</dt><dd>+98,716 張</dd></div><div><dt>投信近 20 日</dt><dd>+1,641 張</dd></div><div><dt>融資近 20 日</dt><dd>+2.9%</dd></div><div><dt>最新月營收年增</dt><dd>+6.6%</dd></div><div><dt>近四季 EPS</dt><dd>7.77 元</dd></div>  </dl>
+<p class="note">訊號日同樣出現收紅突破，成交量達截至前一天 5 日均量的 2 倍以上。外資與投信在此前 20 日偏買超，融資小幅增加，最新月營收年增為正。隔天收盤跌破訊號日最低價，且 20 個交易日收盤報酬符合本站失靈條件；這提醒讀者，放量突破不等於訊號已獲確認。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="I07.html">← 布林通道</a>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="I09.html">OBV →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

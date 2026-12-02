@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大戶散戶持股週變化｜台股技術分析圖解</title>
+<meta name="description" content="用股權分散統計的週變化，觀察大小持股級距占比是否往相反方向移動。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html" aria-current="page">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">社群常見變形</a> › S12</p>
+  <h1>大戶散戶持股週變化</h1>
+  <p class="lead">用股權分散統計的週變化，觀察大小持股級距占比是否往相反方向移動。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/S12_m.png" width="1080" height="1350"><img class="fig" src="../img/S12.png" width="1600" height="1000" loading="lazy" alt="大戶散戶持股週變化 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>這個指標比較最近兩次已公告的股權分散資料，看看各持股級距占整體股數的比重增加或減少。</p>
+<p>社群常見說法會把原始資料的最高持股級距稱為大戶，將 1 至 100,000 股的九個較小級距合計稱為散戶。兩組占比反向變動時，常被用來觀察持股分布是否集中或分散。</p>
+<p>它反映的是帳戶級距的占比變化，不是每天的成交量，也不能直接辨識帳戶背後是哪一類投資人。</p>
+</section>
+  <section><h2>條件怎麼定</h2><p>先用最新公告的持股占比減掉前一次公告的占比，差額以百分點表示。例如占比從 10% 變成 11%，是增加 1 個百分點，不是增加 10%。</p>
+<p>大戶採原始資料定義的最高持股級距，散戶則合計 1 至 100,000 股的九個較小級距，中間的持股級距不納入這兩組。</p>
+<p>絕對變動達 2、1、0.5 個百分點，可分別視為較大、中等與明顯變化；未滿 0.5 個百分點屬小幅變動，沒有變化則為持平。</p>
+<p>本站挑實例用的條件：先將最新占比減前次占比的差額四捨五入到小數點後兩位。資料日期後第一個交易日，若大戶增加至少 0.5 個百分點、散戶減少至少 0.5 個百分點，視為看漲訊號；反過來大戶減少至少 0.5 個百分點、散戶增加至少 0.5 個百分點，視為看跌訊號。看漲訊號後第 20 個交易日收盤上漲至少 8%，且期間最低收盤不低於訊號日收盤的 95% 算成功，20 日後下跌至少 5% 算失靈；看跌訊號後 20 日下跌至少 8%，且期間最高收盤不高於訊號日收盤的 105% 算成功，20 日後上漲至少 5% 算失靈。</p>
+</section>
+  <section><h2>怎麼看</h2><p>大戶占比提高、散戶占比降低，表示持股分布往最高級距移動；反向變化則表示較小級距的合計占比提高。</p>
+<p>變動幅度越大，代表這次公告與前次相比的級距分布改變越明顯，但不代表一定有同等規模的買賣發生。</p>
+<p>可搭配股價位置、成交量、外資與投信買賣超、融資變化一起看，確認不同資料是否呈現相近方向。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>持股級距是帳戶規模，不等於投資人身分。同一投資人可能使用多個帳戶，不同投資人也可能落在同一級距。</p>
+<p>帳戶間轉帳、持股跨越級距門檻，或股本變動，都可能改變占比，不一定代表市場出現大量買進或賣出。</p>
+<p>散戶占比增加不是必然的反向訊號，大戶占比增加也不保證上漲。這是週頻資料，遇到快速行情時可能無法即時反映。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>穩懋 3105</strong>　訊號日 2025-10-13
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/S12_3105O_20251013_m.png" width="1080" height="1350"><img class="fig" src="../ex/S12_3105O_20251013.png" width="1600" height="1000" loading="lazy" alt="成功例 1：穩懋 2025-10-13"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+23.1%</dd></div><div><dt>外資近 20 日</dt><dd>+6,444 張</dd></div><div><dt>投信近 20 日</dt><dd>−1,226 張</dd></div><div><dt>融資近 20 日</dt><dd>−6.6%</dd></div><div><dt>最新月營收年增</dt><dd>+26.3%</dd></div><div><dt>近四季 EPS</dt><dd>-1.24 元</dd></div>  </dl>
+<p class="note">大戶占比增加、散戶占比減少，形成本站定義的看漲訊號。外資同期偏買超，投信偏賣超，融資餘額下降約 7%，最新月營收年增為正，但近四季 EPS 為負。訊號後 20 日達到本站看漲成功判準，這是以價格結果認定，不代表單一籌碼背景就是上漲原因。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>華通 2313</strong>　訊號日 2026-06-22
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/S12_2313_20260622_m.png" width="1080" height="1350"><img class="fig" src="../ex/S12_2313_20260622.png" width="1600" height="1000" loading="lazy" alt="成功例 2：華通 2026-06-22"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>−19.2%</dd></div><div><dt>外資近 20 日</dt><dd>−72,758 張</dd></div><div><dt>投信近 20 日</dt><dd>−17,515 張</dd></div><div><dt>融資近 20 日</dt><dd>+0.2%</dd></div><div><dt>最新月營收年增</dt><dd>+13.0%</dd></div><div><dt>近四季 EPS</dt><dd>5.67 元</dd></div>  </dl>
+<p class="note">大戶占比減少、散戶占比增加，形成本站定義的看跌訊號。外資與投信同期都偏賣超，融資餘額變動不大，最新月營收年增為正且近四季 EPS 為正。訊號後 20 日達到本站看跌成功判準，級距變化、法人買賣方向與結果在這段期間呈現同向。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>聯亞 3081</strong>　訊號日 2022-07-18
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/S12_3081O_20220718_m.png" width="1080" height="1350"><img class="fig" src="../ex/S12_3081O_20220718.png" width="1600" height="1000" loading="lazy" alt="失靈例：聯亞 2022-07-18"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+41.7%</dd></div><div><dt>外資近 20 日</dt><dd>−2,958 張</dd></div><div><dt>投信近 20 日</dt><dd>+18 張</dd></div><div><dt>融資近 20 日</dt><dd>+58.7%</dd></div><div><dt>最新月營收年增</dt><dd>+46.3%</dd></div><div><dt>近四季 EPS</dt><dd>1.80 元</dd></div>  </dl>
+<p class="note">大戶占比減少、散戶占比增加，原本是本站定義的看跌訊號。外資同期偏賣超，投信小幅買超，融資餘額增加約 59%，最新月營收年增率維持正成長。訊號後 20 日股價反而上漲，未達看跌判準；教訓是不要把帳戶分布直接當成反轉預告。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="S11.html">← 投信外資連續買賣超</a>  <a class="up" href="index.html">目錄</a>
+<span></span></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

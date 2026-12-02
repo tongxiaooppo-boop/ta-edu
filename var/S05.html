@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MACD 柱狀體縮腳｜台股技術分析圖解</title>
+<meta name="description" content="MACD 負柱連縮三天代表下跌動能轉弱，並非反轉保證。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html" aria-current="page">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">社群常見變形</a> › S05</p>
+  <h1>MACD 柱狀體縮腳</h1>
+  <p class="lead">MACD 負柱連縮三天代表下跌動能轉弱，並非反轉保證。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/S05_m.png" width="1080" height="1350"><img class="fig" src="../img/S05.png" width="1600" height="1000" loading="lazy" alt="MACD 柱狀體縮腳 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>MACD 用短期與長期指數移動平均線的差距觀察動能，柱狀體則顯示 DIF 與訊號線之間的距離。</p>
+<p>柱狀體在零軸下方，表示短期動能仍偏弱；負柱逐日縮短，代表下跌動能的幅度正在減少。</p>
+<p>社群常見說法把負柱連續縮短稱為<strong>縮腳</strong>或<strong>抽腳</strong>，用來留意跌勢是否可能放慢。</p>
+</section>
+  <section><h2>條件怎麼定</h2><p>DIF＝12 日 EMA−26 日 EMA，DEA＝DIF 的 9 日 EMA，柱狀體＝DIF−DEA。EMA 的權重係數為 α＝2÷（n＋1），以首 n 日 SMA 起始並暖機 120 日。</p>
+<p>有些軟體會把柱狀體數值乘以 2 顯示，但不影響負柱是否連續縮短的判斷。配色設定可能不同，應以柱值正負與數值變化為準。</p>
+<p>本站挑實例用的條件：柱狀體連續 3 個交易日都在零軸下，且每天數值都比前一天高、逐步靠近零軸，在第 3 天確認訊號。篩選時保留縮腳後負柱再次擴大的案例；這是看漲訊號，訊號後第 20 個交易日收盤上漲 8% 以上且期間最低收盤不低於訊號日收盤 95% 算成功，第 20 日收盤下跌 5% 以上算失靈。</p>
+</section>
+  <section><h2>怎麼看</h2><p>負柱縮短最直接的意義是跌勢動能減弱，不代表價格已經轉為上漲趨勢。</p>
+<p>若負柱後來又加長，表示負向動能再度擴大；若柱狀體穿越零軸，則代表 DIF 與 DEA 的相對位置已改變。</p>
+<p>可搭配股價是否仍在破底、短期均線方向與成交量變化一起觀察，避免只看單一指標。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>縮腳可能只是下跌途中暫時放慢，之後負柱仍可能重新拉長，因此連續 3 根縮短不能確認低點。</p>
+<p>柱狀體接近零軸時，數值容易隨小幅價格波動反覆變化，訊號通常較敏感。</p>
+<p>不同看盤軟體的紅綠柱定義不一定相同，把顏色直接當成漲跌方向，可能會看反訊號。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>日月光投控 3711</strong>　訊號日 2025-10-07
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/S05_3711_20251007_m.png" width="1080" height="1350"><img class="fig" src="../ex/S05_3711_20251007.png" width="1600" height="1000" loading="lazy" alt="成功例 1：日月光投控 2025-10-07"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+35.3%</dd></div><div><dt>外資近 20 日</dt><dd>+51,842 張</dd></div><div><dt>投信近 20 日</dt><dd>−7,504 張</dd></div><div><dt>融資近 20 日</dt><dd>+27.6%</dd></div><div><dt>最新月營收年增</dt><dd>+6.7%</dd></div><div><dt>近四季 EPS</dt><dd>7.90 元</dd></div>  </dl>
+<p class="note">MACD 負柱連續 3 天縮短，符合看漲方向的縮腳訊號。訊號前 20 日外資買超 51,842 張、投信賣超 7,504 張，融資增加 27.6%，最新月營收年增 6.7%，近四季每股盈餘為正。此例依本站成功判準分類，20 日後收盤與期間低點均符合門檻。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>台燿 6274</strong>　訊號日 2026-03-16
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/S05_6274O_20260316_m.png" width="1080" height="1350"><img class="fig" src="../ex/S05_6274O_20260316.png" width="1600" height="1000" loading="lazy" alt="成功例 2：台燿 2026-03-16"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+84.8%</dd></div><div><dt>外資近 20 日</dt><dd>+7,763 張</dd></div><div><dt>投信近 20 日</dt><dd>−26,828 張</dd></div><div><dt>融資近 20 日</dt><dd>+58.1%</dd></div><div><dt>最新月營收年增</dt><dd>+74.8%</dd></div><div><dt>近四季 EPS</dt><dd>10.94 元</dd></div>  </dl>
+<p class="note">訊號日的 MACD 負柱已連續縮短 3 天，仍位於零軸下方。訊號前 20 日外資買超 7,763 張、投信賣超 26,828 張，融資增加 58.1%，最新月營收年增 74.8%，近四季每股盈餘為正。此例達到本站成功判準，顯示縮腳訊號之後的表現仍須以價格結果檢驗。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>友達 2409</strong>　訊號日 2020-02-20
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/S05_2409_20200220_m.png" width="1080" height="1350"><img class="fig" src="../ex/S05_2409_20200220.png" width="1600" height="1000" loading="lazy" alt="失靈例：友達 2020-02-20"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>−37.7%</dd></div><div><dt>外資近 20 日</dt><dd>+142,632 張</dd></div><div><dt>投信近 20 日</dt><dd>+63,809 張</dd></div><div><dt>融資近 20 日</dt><dd>−5.7%</dd></div><div><dt>最新月營收年增</dt><dd>−28.1%</dd></div><div><dt>近四季 EPS</dt><dd>-1.04 元</dd></div>  </dl>
+<p class="note">MACD 負柱雖連續縮短 3 天，但訊號後未達本站看漲訊號的表現門檻。訊號前 20 日外資與投信都買超，融資減少 5.7%，但最新月營收年減 28.1%，近四季每股盈餘為負。此例在 20 日後收盤下跌並超過失靈門檻，提醒讀者縮腳與單一籌碼方向都不能單獨確認反轉。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="S04.html">← KD 低檔二次金叉</a>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="S06.html">布林喇叭口 →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

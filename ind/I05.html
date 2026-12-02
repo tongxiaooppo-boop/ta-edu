@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSI｜台股技術分析圖解</title>
+<meta name="description" content="用近期漲跌幅度的相對強弱，觀察股價動能偏多或偏空。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html" aria-current="page">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">技術指標</a> › I05</p>
+  <h1>RSI</h1>
+  <p class="lead">用近期漲跌幅度的相對強弱，觀察股價動能偏多或偏空。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I05_m.png" width="1080" height="1350"><img class="fig" src="../img/I05.png" width="1600" height="1000" loading="lazy" alt="RSI 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>RSI 是相對強弱指標，將近期上漲與下跌的幅度放在一起比較，數值介於 0 到 100 之間。</p>
+<p>RSI 越高，表示近期上漲動能相對較強；RSI 越低，表示近期下跌動能相對較強。台股常見 RSI6、RSI12 與 RSI14，其中天數較短的 RSI 變動更快。</p>
+</section>
+  <section><h2>怎麼算</h2><p>先把每天收盤比前一天上漲的部分記為上漲幅度，下跌的部分記為下跌幅度；沒有上漲或下跌時，該項就記為 0。</p>
+<p>RSI＝100×平均上漲幅度÷（平均上漲幅度＋平均下跌幅度）。上漲與下跌幅度相等時，RSI 會落在 50。</p>
+<p>本站採用 Wilder 平滑法，第一筆先取前 n 天的平均，之後以舊平均乘上 n−1、加上今天數值，再除以 n。不同平滑算法算出的 RSI 可能不同，不能直接混著比較。</p>
+<p>本站挑實例用的條件：RSI6 由下往上穿過 RSI12，且前一天 RSI6 低於 40，當天收盤也站在 20 日均線之上；訊號後 20 個交易日上漲達 10% 以上列為成功，下跌達 8% 以上列為失靈。</p>
+</section>
+  <section><h2>怎麼看</h2><p>RSI 在 50 之上，通常表示近期上漲幅度較大；在 50 之下，則表示近期下跌幅度較大。50 比較適合當動能強弱的分界，不是股價必定反轉的位置。</p>
+<p>社群常見說法會把 70 以上視為<strong>超買</strong>、30 以下視為<strong>超賣</strong>，也有人用 80／20。門檻要和 RSI 天數一起看，短天期 RSI 本來就比較容易進入高低檔。</p>
+<p>RSI6 上穿 RSI12，代表短期動能轉強；反向下穿則代表短期動能轉弱。若價格也突破或跌破重要位置，訊號通常較值得留意。</p>
+<p>股價創新高但 RSI 沒創新高，或股價破低但 RSI 沒破低，稱為<strong>背離</strong>。背離是動能變化的提醒，仍要等價格後續表現確認。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>RSI 高於 70 不等於股價立刻見頂，強勢走勢可能讓 RSI 長時間停在高檔；RSI 低於 30 也不等於一定止跌。</p>
+<p>盤整時 RSI6 和 RSI12 容易反覆交叉，單靠一次交叉判斷方向，常會遇到假訊號。</p>
+<p>背離出現多次，不代表反轉機率會跟著累加。若價格沒有跌破支撐或突破壓力，背離可能只是趨勢中的暫時停頓。</p>
+<p>簡單平均版與 Wilder 平滑版的 RSI 數值不一定相同，先確認看盤軟體採用的算法與參數，才不會把不同指標當成同一件事。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>台積電 2330</strong>　訊號日 2026-04-01
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I05_2330_20260401_m.png" width="1080" height="1350"><img class="fig" src="../ex/I05_2330_20260401.png" width="1600" height="1000" loading="lazy" alt="成功例 1：台積電 2026-04-01"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+22.0%</dd></div><div><dt>外資近 20 日</dt><dd>−197,888 張</dd></div><div><dt>投信近 20 日</dt><dd>+6,528 張</dd></div><div><dt>融資近 20 日</dt><dd>+18.7%</dd></div><div><dt>最新月營收年增</dt><dd>+36.8%</dd></div><div><dt>近四季 EPS</dt><dd>66.26 元</dd></div>  </dl>
+<p class="note">訊號當天短期 RSI 由低檔上穿較長期 RSI，前一日 RSI6 偏低，收盤仍站在 20 日均線之上。外資同期賣超，但投信買超、融資增加，且當時營收年增明顯。籌碼雖有分歧，價格後續仍延續上攻，這次動能轉強獲得趨勢配合。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>國巨 2327</strong>　訊號日 2017-07-11
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I05_2327_20170711_m.png" width="1080" height="1350"><img class="fig" src="../ex/I05_2327_20170711.png" width="1600" height="1000" loading="lazy" alt="成功例 2：國巨 2017-07-11"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+22.4%</dd></div><div><dt>外資近 20 日</dt><dd>−2,265 張</dd></div><div><dt>投信近 20 日</dt><dd>−1,274 張</dd></div><div><dt>融資近 20 日</dt><dd>+14.1%</dd></div><div><dt>最新月營收年增</dt><dd>+7.3%</dd></div><div><dt>近四季 EPS</dt><dd>7.25 元</dd></div>  </dl>
+<p class="note">當時同樣出現 RSI6 上穿 RSI12，且股價守在 20 日均線上方，顯示弱勢後有短線回溫。外資與投信同期偏賣，融資卻增加，營收則維持年增，籌碼並不完全一致。後續價格持續走強，說明 RSI 訊號仍要回到價格趨勢驗證。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>南亞 1303</strong>　訊號日 2024-11-18
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I05_1303_20241118_m.png" width="1080" height="1350"><img class="fig" src="../ex/I05_1303_20241118.png" width="1600" height="1000" loading="lazy" alt="失靈例：南亞 2024-11-18"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>−20.6%</dd></div><div><dt>外資近 20 日</dt><dd>−7,294 張</dd></div><div><dt>投信近 20 日</dt><dd>+5,352 張</dd></div><div><dt>融資近 20 日</dt><dd>−5.8%</dd></div><div><dt>最新月營收年增</dt><dd>+4.8%</dd></div><div><dt>近四季 EPS</dt><dd>0.41 元</dd></div>  </dl>
+<p class="note">訊號雖符合短期 RSI 上穿、前一日低於 40 與站上月線，但後續價格沒有延續上漲。外資同期賣超、投信買超、融資下降，營收僅小幅年增，近四季獲利也不高。教訓是交叉只代表當下動能改善，不能取代對趨勢、基本面與籌碼背景的觀察。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="I04.html">← KD</a>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="I06.html">MACD →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

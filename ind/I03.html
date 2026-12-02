@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乖離率｜台股技術分析圖解</title>
+<meta name="description" content="用股價與均線的百分比距離，觀察價格偏離近期平均的程度。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html" aria-current="page">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">技術指標</a> › I03</p>
+  <h1>乖離率</h1>
+  <p class="lead">用股價與均線的百分比距離，觀察價格偏離近期平均的程度。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I03_m.png" width="1080" height="1350"><img class="fig" src="../img/I03.png" width="1600" height="1000" loading="lazy" alt="乖離率 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>乖離率（<strong>BIAS</strong>）衡量收盤價比某條移動平均線高或低多少百分比，數值越大，表示價格離近期平均越遠。</p>
+<p>正乖離代表股價在均線上方，負乖離代表股價在均線下方。常見期間有 6、12、20、24 日，其中 20 日可搭配月線觀察。</p>
+</section>
+  <section><h2>怎麼算</h2><p>n 日乖離率＝（收盤價−n 日均線）÷n 日均線×100%。乖離率為 15%，表示收盤價比該均線高 15%。</p>
+<p>均線每天都會更新，所以乖離率除了受股價漲跌影響，也會因均線逐漸靠近或遠離股價而改變。</p>
+<p>同樣的乖離數值，放在不同股票或不同波動環境，代表的偏離程度可能不同，較適合和個股自己的歷史分布比較。</p>
+<p>本站挑實例用的條件：前一日 20 日乖離率在 −15% 或更低，今天由下往上穿越 −15%，且今天收盤高於前一日。訊號後 10 個交易日收盤上漲 8% 以上算成功；下跌 8% 以上算失靈。</p>
+</section>
+  <section><h2>怎麼看</h2><p>正乖離擴大，表示股價離均線越來越遠、在均線上方；負乖離擴大，表示股價在均線下方越離越遠。乖離也會因為均線本身移動而改變，不一定等於股價漲跌速度。它描述偏離程度，不是直接預告漲跌。</p>
+<p>絕對值很大時，可回頭比較這檔股票過去常出現的範圍，再搭配均線方向、成交量與整體趨勢判讀。</p>
+<p>乖離縮小不一定是股價反彈，也可能是價格橫向整理，讓均線慢慢追上股價。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>負乖離很大不等於已經落底，弱勢行情可能持續下跌，讓乖離率長時間停留在低檔。</p>
+<p>正乖離很大也不等於立刻見頂，強勢行情可能持續延伸，同時讓均線逐步跟上。</p>
+<p>不要把單一百分比門檻套用到所有股票與天期。緩漲、緩跌或狹幅整理時，乖離率的辨識度也可能較低。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>聯發科 2454</strong>　訊號日 2020-03-20
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I03_2454_20200320_m.png" width="1080" height="1350"><img class="fig" src="../ex/I03_2454_20200320.png" width="1600" height="1000" loading="lazy" alt="成功例 1：聯發科 2020-03-20"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+15.1%</dd></div><div><dt>外資近 20 日</dt><dd>−13,409 張</dd></div><div><dt>投信近 20 日</dt><dd>−547 張</dd></div><div><dt>融資近 20 日</dt><dd>−20.7%</dd></div><div><dt>最新月營收年增</dt><dd>+28.7%</dd></div><div><dt>近四季 EPS</dt><dd>13.08 元</dd></div>  </dl>
+<p class="note">20 日乖離率從 −23.2% 回到 −14.5%，且當日收盤高於前一日，符合負乖離由深處回升的訊號。外資近 20 日累計賣超逾 13,000 張，投信也偏賣超，融資餘額減少約 20.7%，最新月營收年增 28.7%。依本站 10 日判準列為成功，且後 20、60 日收盤均上漲；僅憑這些背景資料不能判定上漲原因。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>國巨 2327</strong>　訊號日 2018-02-21
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I03_2327_20180221_m.png" width="1080" height="1350"><img class="fig" src="../ex/I03_2327_20180221.png" width="1600" height="1000" loading="lazy" alt="成功例 2：國巨 2018-02-21"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+57.5%</dd></div><div><dt>外資近 20 日</dt><dd>−8,844 張</dd></div><div><dt>投信近 20 日</dt><dd>+865 張</dd></div><div><dt>融資近 20 日</dt><dd>+45.1%</dd></div><div><dt>最新月營收年增</dt><dd>+34.3%</dd></div><div><dt>近四季 EPS</dt><dd>11.61 元</dd></div>  </dl>
+<p class="note">20 日乖離率從 −16.3% 回到 −12.2%，當日收盤也高於前一日，符合跌深後乖離縮小的條件。外資近 20 日累計賣超逾 8,800 張，投信買超約 865 張，融資餘額增加約 45.1%，最新月營收年增 34.3%。依本站 10 日判準列為成功，後 20、60 日收盤均上漲，顯示法人與融資的方向不一定完全一致。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>大立光 3008</strong>　訊號日 2017-12-11
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I03_3008_20171211_m.png" width="1080" height="1350"><img class="fig" src="../ex/I03_3008_20171211.png" width="1600" height="1000" loading="lazy" alt="失靈例：大立光 2017-12-11"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>−15.7%</dd></div><div><dt>外資近 20 日</dt><dd>−1,619 張</dd></div><div><dt>投信近 20 日</dt><dd>−552 張</dd></div><div><dt>融資近 20 日</dt><dd>+46.4%</dd></div><div><dt>最新月營收年增</dt><dd>+7.8%</dd></div><div><dt>近四季 EPS</dt><dd>192.54 元</dd></div>  </dl>
+<p class="note">20 日乖離率從 −16.2% 回到 −14.0%，表面上已上穿本站使用的 −15% 門檻。外資與投信近 20 日都偏賣超，融資餘額增加約 46.4%，最新月營收年增 7.8%。依本站判準屬於失靈，後 20、60 日收盤均下跌；讀者可學到，乖離上穿只代表偏離縮小，不能單獨當成趨勢已翻多的證明。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="I02.html">← EMA</a>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="I04.html">KD →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

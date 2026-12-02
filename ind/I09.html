@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OBV｜台股技術分析圖解</title>
+<meta name="description" content="依每日收盤漲跌加減成交量，觀察量價方向是否一致。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html" aria-current="page">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">技術指標</a> › I09</p>
+  <h1>OBV</h1>
+  <p class="lead">依每日收盤漲跌加減成交量，觀察量價方向是否一致。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I09_m.png" width="1080" height="1350"><img class="fig" src="../img/I09.png" width="1600" height="1000" loading="lazy" alt="OBV 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>OBV 會依今天收盤比前一天高或低，把當日成交量加進或扣出累計值，用來觀察量能是否跟著價格方向移動。</p>
+<p>它看的是累積線的高低與轉折，不是實際資金流入流出的統計，也不能單靠數值判斷股價高低。</p>
+</section>
+  <section><h2>怎麼算</h2><p>OBV 可從 0 或任意起始值開始計算。今天收盤高於前一天，就把今天成交量加到昨天的 OBV。</p>
+<p>今天收盤低於前一天，就從昨天的 OBV 扣掉今天成交量；若兩天收盤相同，OBV 維持不變。</p>
+<p>OBV 沒有固定天數參數，常見做法是觀察 10 或 20 日均線，或比較近期 20、60 日的高低點。</p>
+<p>本站挑實例用的條件是：今天收盤價與 OBV 都高於各自在前 20 個交易日的最高點。訊號後 20 個交易日收盤報酬達 10% 以上算成功，報酬達 −8% 以下算失靈。</p>
+</section>
+  <section><h2>怎麼看</h2><p>股價與 OBV 一起創高，表示依這個算法累積的量能與價格走勢方向一致，突破的訊號較完整。</p>
+<p>若 OBV 先突破整理區高點、股價還沒明顯上去，可以繼續觀察價格是否跟進，不代表一定會上漲。</p>
+<p>股價創高但 OBV 沒有同步創高，常被視為量價背離的提醒。重點是比較同一檔股票自己的 OBV 走勢，不是和其他股票比絕對數字。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>收盤只比前一天高一點點，OBV 仍會把全天成交量全部加進去，未必能反映盤中的買賣拉鋸。</p>
+<p>單日異常大量會在累積線留下很大影響，之後可能讓 OBV 長時間看起來偏高或偏低。</p>
+<p>OBV 上升不等於實際資金淨流入，盤整時也可能反覆出現假突破，最好搭配價格位置、均量與其他指標一起看。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>聯發科 2454</strong>　訊號日 2026-04-16
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I09_2454_20260416_m.png" width="1080" height="1350"><img class="fig" src="../ex/I09_2454_20260416.png" width="1600" height="1000" loading="lazy" alt="成功例 1：聯發科 2026-04-16"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+68.9%</dd></div><div><dt>外資近 20 日</dt><dd>−8,975 張</dd></div><div><dt>投信近 20 日</dt><dd>−2,785 張</dd></div><div><dt>融資近 20 日</dt><dd>+36.0%</dd></div><div><dt>最新月營收年增</dt><dd>−8.1%</dd></div><div><dt>近四季 EPS</dt><dd>66.17 元</dd></div>  </dl>
+<p class="note">訊號出現時，價格與 OBV 一起越過前 20 日高點，成交值也在市場前段班。外資與投信同期偏賣、融資明顯增加，最新月營收年減，背景並不完全一致。後來價格仍延續上行，表示突破後的量價動能持續，但不能把 OBV 當成上漲原因。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>欣興 3037</strong>　訊號日 2020-07-21
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I09_3037_20200721_m.png" width="1080" height="1350"><img class="fig" src="../ex/I09_3037_20200721.png" width="1600" height="1000" loading="lazy" alt="成功例 2：欣興 2020-07-21"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+51.0%</dd></div><div><dt>外資近 20 日</dt><dd>+51,496 張</dd></div><div><dt>投信近 20 日</dt><dd>+25,020 張</dd></div><div><dt>融資近 20 日</dt><dd>−3.3%</dd></div><div><dt>最新月營收年增</dt><dd>+7.3%</dd></div><div><dt>近四季 EPS</dt><dd>2.23 元</dd></div>  </dl>
+<p class="note">訊號當天價格與 OBV 同步創下前 20 日新高，成交值排名也很前面。外資與投信同期大買、融資略減，最新月營收年增，籌碼與基本背景偏向支持突破。這些條件與量價走勢方向一致，後續走勢因此能延續。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>南亞 1303</strong>　訊號日 2018-09-21
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I09_1303_20180921_m.png" width="1080" height="1350"><img class="fig" src="../ex/I09_1303_20180921.png" width="1600" height="1000" loading="lazy" alt="失靈例：南亞 2018-09-21"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>−12.0%</dd></div><div><dt>外資近 20 日</dt><dd>+23,549 張</dd></div><div><dt>投信近 20 日</dt><dd>+636 張</dd></div><div><dt>融資近 20 日</dt><dd>+5.4%</dd></div><div><dt>最新月營收年增</dt><dd>+14.1%</dd></div><div><dt>近四季 EPS</dt><dd>8.16 元</dd></div>  </dl>
+<p class="note">當時價格與 OBV 雖同創前 20 日高點，但後續沒有守住突破位置。外資與投信同期買超、月營收年增，但融資也增加，顯示單一背景正向仍不足以保證趨勢延續。這個案例提醒讀者，看到 OBV 創高後仍要觀察價格是否站穩，而不是把突破直接當成定局。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="I08.html">← 成交量與均量</a>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="I10.html">威廉指標 →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

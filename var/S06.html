@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>布林喇叭口｜台股技術分析圖解</title>
+<meta name="description" content="布林喇叭口先找波動收斂，再觀察通道往哪一邊擴張。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html" aria-current="page">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">社群常見變形</a> › S06</p>
+  <h1>布林喇叭口</h1>
+  <p class="lead">布林喇叭口先找波動收斂，再觀察通道往哪一邊擴張。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/S06_m.png" width="1080" height="1350"><img class="fig" src="../img/S06.png" width="1600" height="1000" loading="lazy" alt="布林喇叭口 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>布林通道以 20 日均線當中線，再依近期價格波動程度畫出上下軌。通道變寬或變窄，主要反映市場波動正在放大或收斂。</p>
+<p><strong>布林喇叭口</strong>是通道從窄變寬的樣子，常出現在整理後行情開始加速時。但開口可能朝上也可能朝下，不能直接當成上漲訊號。</p>
+</section>
+  <section><h2>條件怎麼定</h2><p>中線是最近 20 個交易日收盤價的平均；上軌＝中線＋2σ，下軌＝中線−2σ，其中 σ 是最近 20 日收盤價的母體標準差。</p>
+<p>帶寬＝（上軌−下軌）÷中線。帶寬愈小，表示近期收盤價集中、波動較低；帶寬擴大，表示價格開始出現較大的變化。</p>
+<p>本站挑實例用的條件是帶寬低於或等於前 120 個交易日帶寬的第 20 百分位，列為壓縮；前 10 個交易日內曾壓縮、今天帶寬比 3 個交易日前大超過 20%，且收盤站上上軌為向上開口，收盤跌破下軌為向下開口。壓縮與向上開口以訊號後 20 個交易日收盤較訊號日高視為成功、較低視為失靈；向下開口則反過來判斷。</p>
+</section>
+  <section><h2>怎麼看</h2><p>先看到帶寬縮小，代表市場正在等待新的方向，但此時還不知道會往上或往下。接著看收盤突破哪一側軌道，以及帶寬是否持續放大。</p>
+<p>收盤站到上軌外，表示短線買方力道較強；收在下軌外，則表示賣方壓力較大。重點是突破後能否延續，而不是只看單日穿越。</p>
+<p>可搭配均線方向、成交量與基本面資料觀察。若大方向本來偏多，向上開口較容易被視為趨勢延伸；反之也可能只是短暫急彈。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>壓縮只代表波動降低，不代表之後一定往上。把所有窄幅整理都當成起漲訊號，容易忽略向下跌破的風險。</p>
+<p>價格不會永遠符合固定的常態分布，所以碰到上軌不一定過熱，跌破下軌也不一定立刻反彈。布林通道是描述近期狀態，不是預言價格邊界。</p>
+<p>大漲或大跌後帶寬本來就會快速放大，因此開口訊號可能已落後部分行情。若突破後很快回到通道內，通常要提防假突破。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>日月光投控 3711</strong>　訊號日 2026-03-27
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/S06_3711_20260327_m.png" width="1080" height="1350"><img class="fig" src="../ex/S06_3711_20260327.png" width="1600" height="1000" loading="lazy" alt="成功例 1：日月光投控 2026-03-27"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+44.5%</dd></div><div><dt>外資近 20 日</dt><dd>−25,767 張</dd></div><div><dt>投信近 20 日</dt><dd>+7,876 張</dd></div><div><dt>融資近 20 日</dt><dd>+19.8%</dd></div><div><dt>最新月營收年增</dt><dd>+21.3%</dd></div><div><dt>近四季 EPS</dt><dd>8.16 元</dd></div>  </dl>
+<p class="note">訊號日的帶寬落在長期低檔，屬於壓縮，代表價格先進入窄幅整理。外資前 20 日偏賣、投信偏買，融資增加，而最新月營收維持成長。之後向上走出趨勢，顯示壓縮在營運不弱與買盤承接下，可能轉成正向擴張。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>金像電 2368</strong>　訊號日 2018-07-27
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/S06_2368_20180727_m.png" width="1080" height="1350"><img class="fig" src="../ex/S06_2368_20180727.png" width="1600" height="1000" loading="lazy" alt="成功例 2：金像電 2018-07-27"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+52.2%</dd></div><div><dt>外資近 20 日</dt><dd>−1,019 張</dd></div><div><dt>投信近 20 日</dt><dd>+0 張</dd></div><div><dt>融資近 20 日</dt><dd>−2.9%</dd></div><div><dt>最新月營收年增</dt><dd>+1.0%</dd></div><div><dt>近四季 EPS</dt><dd>-0.44 元</dd></div>  </dl>
+<p class="note">訊號出現在壓縮階段，短線隨後擴張並上漲。外資小幅賣超、投信沒有明顯著墨，融資下降，營收年增有限且近四季盈餘為負。它的短線表現成功，但較長時間未延續，提醒帶寬只告訴你波動變大，不會保證趨勢持久。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>聯亞 3081</strong>　訊號日 2023-07-28
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/S06_3081O_20230728_m.png" width="1080" height="1350"><img class="fig" src="../ex/S06_3081O_20230728.png" width="1600" height="1000" loading="lazy" alt="失靈例：聯亞 2023-07-28"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>−23.6%</dd></div><div><dt>外資近 20 日</dt><dd>+78 張</dd></div><div><dt>投信近 20 日</dt><dd>+354 張</dd></div><div><dt>融資近 20 日</dt><dd>+8.4%</dd></div><div><dt>最新月營收年增</dt><dd>−52.6%</dd></div><div><dt>近四季 EPS</dt><dd>3.06 元</dd></div>  </dl>
+<p class="note">壓縮後，帶寬在短期內明顯放大，收盤突破上軌，出現向上開口。外資與投信同期偏買，融資也增加，但最新月營收呈大幅年減。後續反而走弱，教訓是上軌外收盤只是波動突破，遇到基本面轉弱時不宜把它當成趨勢確認。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="S05.html">← MACD 柱狀體縮腳</a>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="S07.html">SAR 翻多 →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

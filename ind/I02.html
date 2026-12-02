@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMA｜台股技術分析圖解</title>
+<meta name="description" content="讓近期收盤價權重較高的平均線，反應價格變化較快。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html" aria-current="page">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">技術指標</a> › I02</p>
+  <h1>EMA</h1>
+  <p class="lead">讓近期收盤價權重較高的平均線，反應價格變化較快。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I02_m.png" width="1080" height="1350"><img class="fig" src="../img/I02.png" width="1600" height="1000" loading="lazy" alt="EMA 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>指數移動平均線（EMA）也是移動平均線，但會給近期收盤價較高權重，較早的價格權重會逐日遞減。</p>
+<p>相較於同期間的簡單移動平均線，EMA 對新價格通常更敏感，常用來觀察短期趨勢是否轉強或轉弱。</p>
+</section>
+  <section><h2>怎麼算</h2><p>EMA＝當日收盤價×α＋前一日 EMA×（1−α），其中 α＝2÷（n＋1）。n 越小，α 越大，這條線對最新價格的反應也越快。</p>
+<p>剛開始沒有前一日 EMA 時，常以前 n 日收盤價的簡單平均作為起點。不同平台採用的起始值與預熱資料長度可能不同，剛開始幾天的數值不一定完全相同。</p>
+<p>常見的短期組合是 12 日與 26 日 EMA，也是 MACD 計算常用的兩條平均線。</p>
+<p>本站挑實例用的條件，是 12 日 EMA 在今天由下往上穿過 26 日 EMA，26 日 EMA 比 5 個交易日前高，且收盤站上 60 日均線。訊號後 20 個交易日報酬達 10% 以上算成功；若報酬在 −5% 以下，且接下來 1 至 10 個交易日又出現 12 日 EMA 下穿 26 日 EMA，則算失靈。</p>
+</section>
+  <section><h2>怎麼看</h2><p>股價站在上彎的 EMA 之上，表示近期價格仍偏強；跌到下彎的 EMA 之下，則代表短線動能轉弱。</p>
+<p>短期 EMA 由下往上穿過長期 EMA，常被稱為<strong>黃金交叉</strong>；由上往下穿過則是<strong>死亡交叉</strong>。交叉最好連同長期均線方向一起看。</p>
+<p>若 26 日 EMA 本身仍在下彎，短期線上穿可能只是跌深反彈；若長期線也往上，訊號和原有趨勢較一致。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>EMA 反應快不代表能預測未來，盤整時價格上下震盪，反而可能比簡單移動平均線出現更多交叉。</p>
+<p>急漲或急跌後才出現交叉時，價格可能已經走了一段，不能把交叉當成剛起漲或剛轉空的保證。</p>
+<p>不同平台的起算方式、資料長度與調整設定可能不同，直接比較交叉日期或數值前，要先確認參數一致。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>台積電 2330</strong>　訊號日 2026-04-08
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I02_2330_20260408_m.png" width="1080" height="1350"><img class="fig" src="../ex/I02_2330_20260408.png" width="1600" height="1000" loading="lazy" alt="成功例 1：台積電 2026-04-08"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+18.8%</dd></div><div><dt>外資近 20 日</dt><dd>−124,480 張</dd></div><div><dt>投信近 20 日</dt><dd>+2,107 張</dd></div><div><dt>融資近 20 日</dt><dd>+6.0%</dd></div><div><dt>最新月營收年增</dt><dd>+36.8%</dd></div><div><dt>近四季 EPS</dt><dd>66.26 元</dd></div>  </dl>
+<p class="note">型態出現時，12 日 EMA 上穿 26 日 EMA，較長的 EMA 上彎，收盤也在 60 日均線之上。背景欄顯示外資同期明顯賣超、投信小幅買超，融資增加，最新營收年增偏高。後續走勢延續上行，表示當時交叉與中期趨勢及營收動能同向，但外資賣超也提醒不能只看單一籌碼。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>國巨 2327</strong>　訊號日 2018-03-07
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I02_2327_20180307_m.png" width="1080" height="1350"><img class="fig" src="../ex/I02_2327_20180307.png" width="1600" height="1000" loading="lazy" alt="成功例 2：國巨 2018-03-07"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+27.0%</dd></div><div><dt>外資近 20 日</dt><dd>−5,134 張</dd></div><div><dt>投信近 20 日</dt><dd>−49 張</dd></div><div><dt>融資近 20 日</dt><dd>+28.2%</dd></div><div><dt>最新月營收年增</dt><dd>+34.3%</dd></div><div><dt>近四季 EPS</dt><dd>11.61 元</dd></div>  </dl>
+<p class="note">訊號當天短期 EMA 向上穿越長期 EMA，且股價維持在 60 日均線之上。背景欄顯示外資與投信同期皆賣超，融資明顯增加，最新營收年增偏高。後續漲勢延續，顯示價格趨勢與營收成長仍有支撐，但融資快速增加也代表波動風險不低。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>南亞 1303</strong>　訊號日 2024-05-06
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I02_1303_20240506_m.png" width="1080" height="1350"><img class="fig" src="../ex/I02_1303_20240506.png" width="1600" height="1000" loading="lazy" alt="失靈例：南亞 2024-05-06"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>−10.3%</dd></div><div><dt>外資近 20 日</dt><dd>+10,177 張</dd></div><div><dt>投信近 20 日</dt><dd>−1,128 張</dd></div><div><dt>融資近 20 日</dt><dd>+0.3%</dd></div><div><dt>最新月營收年增</dt><dd>−8.9%</dd></div><div><dt>近四季 EPS</dt><dd>0.80 元</dd></div>  </dl>
+<p class="note">型態出現時同樣符合短期 EMA 上穿長期 EMA、長期 EMA 上彎與站上 60 日均線。背景欄顯示外資買超、投信賣超、融資幾乎持平，但最新營收年減且近四季獲利偏低。交叉後不久短期 EMA 又下穿長期 EMA，走勢轉弱；教訓是短線交叉即使搭配法人買超，也要留意營收與反轉訊號。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="I01.html">← 移動平均線 MA</a>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="I03.html">乖離率 →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

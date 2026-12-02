@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MA 包絡線｜台股技術分析圖解</title>
+<meta name="description" content="以均線上下固定百分比畫出軌道，觀察價格偏離與趨勢。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html" aria-current="page">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">技術指標</a> › I14</p>
+  <h1>MA 包絡線</h1>
+  <p class="lead">以均線上下固定百分比畫出軌道，觀察價格偏離與趨勢。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I14_m.png" width="1080" height="1350"><img class="fig" src="../img/I14.png" width="1600" height="1000" loading="lazy" alt="MA 包絡線 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>MA 包絡線是在移動平均線上下各畫一條固定百分比的界線，中間的均線用來看平均趨勢，兩側軌道用來看偏離程度。</p>
+<p>股價靠近上軌，表示相對均線的正乖離較大；靠近下軌，則是負乖離較大。它的寬度固定，不會隨每日波動自動伸縮。</p>
+</section>
+  <section><h2>怎麼算</h2><p>先選一條 n 日移動平均線當中線，再設定偏離比例 p。上軌＝中線 ×（1＋p），下軌＝中線 ×（1−p）。</p>
+<p>例如以 20 日均線和 15% 為設定，上軌就是 20 日均線的 115%，下軌是 20 日均線的 85%。不同股票的波動大小不同，百分比不一定適合同一套設定。</p>
+<p>本站挑實例用的條件是，收盤由下往上突破 20 日均線上方 15% 的上軌，且 20 日均線高於 5 天前，當日成交量至少是前一日 5 日均量的 1.5 倍。訊號後 20 個交易日上漲 10% 以上算成功；若接下來 5 個交易日內任一收盤跌回訊號日的 20 日均線下方，且 20 個交易日後跌幅達 8% 以上，則列為失靈。</p>
+</section>
+  <section><h2>怎麼看</h2><p>中線往上時，代表近 20 日平均成本正在墊高；中線走平或下彎，表示趨勢動能可能減弱。</p>
+<p>帶量突破上軌，可能是買盤推動趨勢加速，也可能只是短線漲太快。要再看後續能否守在上軌附近，或持續創高。</p>
+<p>股價從軌道外回到軌道內，表示偏離可能開始收斂。搭配成交量、K 線型態與其他趨勢指標，較能分辨是整理還是轉弱。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>碰到下軌不等於一定有支撐，空頭走勢中，股價可能長時間落在下軌外。</p>
+<p>上軌也不是自動賣出訊號，它只表示價格已明顯高於均線，仍要看量能、趨勢與後續價格反應。</p>
+<p>MA 包絡線和會依波動度改變寬度的通道不同。設定太寬可能很少出現訊號，設定太窄又容易在盤整時反覆出現假突破。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>南亞科 2408</strong>　訊號日 2025-12-24
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I14_2408_20251224_m.png" width="1080" height="1350"><img class="fig" src="../ex/I14_2408_20251224.png" width="1600" height="1000" loading="lazy" alt="成功例 1：南亞科 2025-12-24"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+42.5%</dd></div><div><dt>外資近 20 日</dt><dd>−2,511 張</dd></div><div><dt>投信近 20 日</dt><dd>+8,536 張</dd></div><div><dt>融資近 20 日</dt><dd>+28.1%</dd></div><div><dt>最新月營收年增</dt><dd>+364.9%</dd></div><div><dt>近四季 EPS</dt><dd>-1.96 元</dd></div>  </dl>
+<p class="note">收盤帶量跨越上軌，20 日均線也維持上行，屬於趨勢加速型訊號。當時成交值居市場前段，投信近 20 日買超，雖然外資偏賣、融資增加，但最新月營收年增很高。量能與營收動能同時出現，有助於突破後的買盤延續；不過近四季每股盈餘仍為負，不能只看單一訊號。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>臻鼎-KY 4958</strong>　訊號日 2026-01-16
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I14_4958_20260116_m.png" width="1080" height="1350"><img class="fig" src="../ex/I14_4958_20260116.png" width="1600" height="1000" loading="lazy" alt="成功例 2：臻鼎-KY 2026-01-16"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+17.5%</dd></div><div><dt>外資近 20 日</dt><dd>+38,104 張</dd></div><div><dt>投信近 20 日</dt><dd>−45,715 張</dd></div><div><dt>融資近 20 日</dt><dd>+110.8%</dd></div><div><dt>最新月營收年增</dt><dd>+22.7%</dd></div><div><dt>近四季 EPS</dt><dd>8.34 元</dd></div>  </dl>
+<p class="note">收盤以明顯量能突破上軌，且 20 日均線走升。外資近 20 日大幅買超，最新月營收維持年增、近四季每股盈餘為正，但投信同步賣超，融資也明顯增加。外資買盤與營收成長提供較正面的背景，不過融資快速升高也提醒讀者，強勢走勢仍可能伴隨較大震盪。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>台玻 1802</strong>　訊號日 2021-01-04
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I14_1802_20210104_m.png" width="1080" height="1350"><img class="fig" src="../ex/I14_1802_20210104.png" width="1600" height="1000" loading="lazy" alt="失靈例：台玻 2021-01-04"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>−23.9%</dd></div><div><dt>外資近 20 日</dt><dd>−1,205 張</dd></div><div><dt>投信近 20 日</dt><dd>+13,106 張</dd></div><div><dt>融資近 20 日</dt><dd>+22.6%</dd></div><div><dt>最新月營收年增</dt><dd>+21.6%</dd></div><div><dt>近四季 EPS</dt><dd>0.09 元</dd></div>  </dl>
+<p class="note">收盤雖然帶量衝出上軌，20 日均線也比 5 天前高，表面符合強勢突破條件。當時投信偏買，但外資偏賣、融資增加，最新月營收雖有年增，近四季每股盈餘仍偏低。突破後很快跌回訊號日的 20 日均線下方，顯示追價力道未能延續；教訓是上軌突破只代表短期強勢，仍要觀察籌碼與後續是否守穩中線。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="I13.html">← ATR</a>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="I15.html">量價背離 →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KD｜台股技術分析圖解</title>
+<meta name="description" content="用收盤價在近期高低區間的位置，觀察短線動能強弱。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html" aria-current="page">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">技術指標</a> › I04</p>
+  <h1>KD</h1>
+  <p class="lead">用收盤價在近期高低區間的位置，觀察短線動能強弱。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I04_m.png" width="1080" height="1350"><img class="fig" src="../img/I04.png" width="1600" height="1000" loading="lazy" alt="KD 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>KD 是隨機指標，將今天收盤價放進近期最高與最低價之間，換成 0 到 100 的相對位置。</p>
+<p>K 線反應較快，D 線是再平滑後的慢線。它適合觀察短線動能變化，但不會直接告訴你價格一定漲或跌。</p>
+</section>
+  <section><h2>怎麼算</h2><p>常見設定為 9、3、3。先找最近 9 個交易日的最高價與最低價，再計算 RSV，收盤越靠近區間高點，RSV 越接近 100。</p>
+<p>RSV＝100×（收盤價−9日最低價）÷（9日最高價−9日最低價）。K 值由前一天 K 值的三分之二，加上今天 RSV 的三分之一組成。</p>
+<p>D 值再用相同方式平滑 K 值，也就是前一天 D 值占三分之二、今天 K 值占三分之一。因此 K 通常比 D 更早轉彎。</p>
+<p>本站挑實例用的條件是當天 K 由下往上穿過 D，K 介於 20 至 50，收盤站上 20 日均線，且 20 日均線高於 5 天前；20 個交易日後上漲 10% 以上算成功。失靈例則是 K、D 連續 5 個交易日都超過 80，之後 20 個交易日仍上漲 15% 以上，表示把高檔當成看跌訊號並不成立。</p>
+</section>
+  <section><h2>怎麼看</h2><p>K 由下往上穿過 D，常稱黃金交叉，表示短線動能轉強；K 由上往下穿過 D，則代表短線動能轉弱。</p>
+<p>K、D 超過 80 常被稱為高檔，低於 20 常被稱為低檔，但這只是收盤位於近期區間的位置，不等於馬上反轉。</p>
+<p>價格創高但 K 的波峰沒有同步提高，可留意高檔背離；價格創低但 K 的低點墊高，則是低檔背離。背離要配合價格高低點、均線與成交量一起判讀。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>強勢上漲時，K、D 可以在 80 以上停留很久，這種高檔鈍化反而可能反映趨勢仍在延續。</p>
+<p>狹幅盤整時，K、D 很容易反覆交叉，但價格波動不大，單看交叉常會遇到假訊號。</p>
+<p>不同軟體的參數、平滑方式與起算資料可能不同，數值與交叉日期也可能略有差異，比較前要先確認設定一致。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>台積電 2330</strong>　訊號日 2025-12-23
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I04_2330_20251223_m.png" width="1080" height="1350"><img class="fig" src="../ex/I04_2330_20251223.png" width="1600" height="1000" loading="lazy" alt="成功例 1：台積電 2025-12-23"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+17.7%</dd></div><div><dt>外資近 20 日</dt><dd>−6,751 張</dd></div><div><dt>投信近 20 日</dt><dd>+15,619 張</dd></div><div><dt>融資近 20 日</dt><dd>+20.2%</dd></div><div><dt>最新月營收年增</dt><dd>+24.5%</dd></div><div><dt>近四季 EPS</dt><dd>61.20 元</dd></div>  </dl>
+<p class="note">當時 K 線由下往上穿過 D 線，數值仍在中低檔區，股價也站在上彎的 20 日均線之上。外資同期偏賣、投信偏買，融資增加，最新月營收維持年增；原本的價格趨勢偏強，讓這次交叉後續得到延續。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>國巨 2327</strong>　訊號日 2019-09-26
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I04_2327_20190926_m.png" width="1080" height="1350"><img class="fig" src="../ex/I04_2327_20190926.png" width="1600" height="1000" loading="lazy" alt="成功例 2：國巨 2019-09-26"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+29.8%</dd></div><div><dt>外資近 20 日</dt><dd>+3,960 張</dd></div><div><dt>投信近 20 日</dt><dd>+818 張</dd></div><div><dt>融資近 20 日</dt><dd>+7.6%</dd></div><div><dt>最新月營收年增</dt><dd>−67.8%</dd></div><div><dt>近四季 EPS</dt><dd>53.81 元</dd></div>  </dl>
+<p class="note">當時 K 高於 D，且兩者仍在 20 至 50 的區間，屬於上升趨勢中的動能轉強訊號。外資與投信同期都偏買、融資小幅增加，但最新月營收年減明顯；價格與籌碼偏強使走勢延續，也提醒技術訊號不代表基本面已同步改善。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>奇鋐 3017</strong>　訊號日 2024-01-30
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I04_3017_20240130_m.png" width="1080" height="1350"><img class="fig" src="../ex/I04_3017_20240130.png" width="1600" height="1000" loading="lazy" alt="失靈例：奇鋐 2024-01-30"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+35.4%</dd></div><div><dt>外資近 20 日</dt><dd>+33,757 張</dd></div><div><dt>投信近 20 日</dt><dd>−1,294 張</dd></div><div><dt>融資近 20 日</dt><dd>−29.3%</dd></div><div><dt>最新月營收年增</dt><dd>+23.1%</dd></div><div><dt>近四季 EPS</dt><dd>12.81 元</dd></div>  </dl>
+<p class="note">K、D 已連續多日停在高檔，若只因超過 80 就預期下跌，後續走勢會證明這個判斷失靈。外資同期大幅買超、融資下降，最新月營收年增，顯示買盤仍有支撐；教訓是高檔鈍化可能是強勢趨勢，而不是立即轉跌訊號。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="I03.html">← 乖離率</a>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="I05.html">RSI →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

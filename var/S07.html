@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAR 翻多｜台股技術分析圖解</title>
+<meta name="description" content="SAR 用會逐步靠近股價的點位，觀察趨勢是否由空轉多或由多轉空。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html" aria-current="page">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">社群常見變形</a> › S07</p>
+  <h1>SAR 翻多</h1>
+  <p class="lead">SAR 用會逐步靠近股價的點位，觀察趨勢是否由空轉多或由多轉空。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/S07_m.png" width="1080" height="1350"><img class="fig" src="../img/S07.png" width="1600" height="1000" loading="lazy" alt="SAR 翻多 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>SAR 是一種跟隨趨勢的指標，圖上通常是一串位在股價上方或下方的點。點位會隨著行情發展逐漸靠近價格，因此又常被稱為拋物線轉向指標。</p>
+<p>點位在股價下方時，通常表示指標判定為上升趨勢；點位翻到股價上方時，則判定為下降趨勢。由上方翻到下方是由空翻多，反過來則是由多翻空。</p>
+<p>趨勢延續愈久，SAR 點靠近股價的速度通常愈快。當價格跨過點位，指標會改判另一個方向。</p>
+</section>
+  <section><h2>條件怎麼定</h2><p>SAR 的基本算法是以前一天的 SAR 為起點，朝目前趨勢中的極端價格移動。公式可寫成 SAR＝前一期 SAR＋加速因子×（極端價格−前一期 SAR），極端價格在上升趨勢看最高價、下降趨勢看最低價。</p>
+<p>加速因子起始為 0.02，每出現一次趨勢新高或新低就增加 0.02，最高為 0.20。上升趨勢的候選 SAR 會受前兩日低點限制，下降趨勢則受前兩日高點限制；當日低點跌破上升中的 SAR，或高點突破下降中的 SAR，就會翻轉方向並重設計算。</p>
+<p>本站挑實例用的條件：先以 100 個交易日暖機計算日線 SAR，昨天為下降趨勢、今天轉為上升趨勢，記為由空翻多；昨天為上升趨勢、今天轉為下降趨勢，記為由多翻空。翻多後第 20 個交易日收盤高於訊號日 8% 以上，且期間最低收盤不低於訊號日收盤的 95% 算成功；第 20 日低於訊號日 5% 以上算失靈。翻空後第 20 日收盤低於訊號日 8% 以上，且期間最高收盤不高於訊號日收盤的 105% 算成功；第 20 日高於訊號日 5% 以上算失靈。</p>
+</section>
+  <section><h2>怎麼看</h2><p>SAR 點由股價上方翻到下方，表示指標從下降趨勢改判為上升趨勢。點由下方翻到上方，則表示原本的上升趨勢已被改判為下降趨勢。</p>
+<p>點位與股價距離愈近，代表指標對價格反向波動愈敏感。這種特性較適合拿來觀察已經有方向的行情，而不是單靠一次翻轉判斷未來。</p>
+<p>可把 SAR 的方向與均線位置、成交量及大盤環境一起對照。多項資料都指向同一方向時，讀者較容易理解訊號所處的背景。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>股價橫向整理時，SAR 點可能在上下兩側反覆切換。每次翻轉都視為新趨勢，容易遇到連續的假訊號。</p>
+<p>日線資料只記錄當日高點、低點與收盤價。若高低點都跨過 SAR，無法得知盤中哪一個價格先出現，因此翻轉只應視為收盤後的日線判定。</p>
+<p>趨勢走得很急時，加速因子會讓點位快速貼近價格。短暫拉回也可能觸發翻向，點位切換不等於趨勢已經完全確認。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>創意 3443</strong>　訊號日 2016-01-25
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/S07_3443_20160125_m.png" width="1080" height="1350"><img class="fig" src="../ex/S07_3443_20160125.png" width="1600" height="1000" loading="lazy" alt="成功例 1：創意 2016-01-25"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+41.5%</dd></div><div><dt>外資近 20 日</dt><dd>−113 張</dd></div><div><dt>投信近 20 日</dt><dd>−380 張</dd></div><div><dt>融資近 20 日</dt><dd>−3.8%</dd></div><div><dt>最新月營收年增</dt><dd>+60.0%</dd></div><div><dt>近四季 EPS</dt><dd>—</dd></div>  </dl>
+<p class="note">SAR 點原本位在股價上方，訊號日翻到下方，日線由空轉多。外資與投信近 20 日都偏賣超，融資餘額略減，最新月營收年增接近六成。訊號後 20 個交易日收盤上漲，達到本站對翻多訊號的成功判準。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>金像電 2368</strong>　訊號日 2018-09-04
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/S07_2368_20180904_m.png" width="1080" height="1350"><img class="fig" src="../ex/S07_2368_20180904.png" width="1600" height="1000" loading="lazy" alt="成功例 2：金像電 2018-09-04"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>−28.7%</dd></div><div><dt>外資近 20 日</dt><dd>+14,302 張</dd></div><div><dt>投信近 20 日</dt><dd>+9,859 張</dd></div><div><dt>融資近 20 日</dt><dd>+98.7%</dd></div><div><dt>最新月營收年增</dt><dd>+15.4%</dd></div><div><dt>近四季 EPS</dt><dd>-0.35 元</dd></div>  </dl>
+<p class="note">SAR 點由股價下方翻到上方，日線由多轉空。外資與投信近 20 日都大幅買超，融資餘額接近倍增，最新月營收年增約一成多，近四季 EPS 為負。訊號後 20 個交易日收盤下跌，達到本站對翻空訊號的成功判準。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>友達 2409</strong>　訊號日 2025-12-15
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/S07_2409_20251215_m.png" width="1080" height="1350"><img class="fig" src="../ex/S07_2409_20251215.png" width="1600" height="1000" loading="lazy" alt="失靈例：友達 2025-12-15"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+32.9%</dd></div><div><dt>外資近 20 日</dt><dd>−161,015 張</dd></div><div><dt>投信近 20 日</dt><dd>+696 張</dd></div><div><dt>融資近 20 日</dt><dd>+9.5%</dd></div><div><dt>最新月營收年增</dt><dd>+3.4%</dd></div><div><dt>近四季 EPS</dt><dd>0.73 元</dd></div>  </dl>
+<p class="note">SAR 雖由多翻空，但訊號後 20 個交易日收盤上漲，符合本站對翻空訊號的失靈定義。外資近 20 日大幅賣超，投信小幅買超，融資餘額增加，最新月營收年增偏低且近四季仍有獲利。讀者可學到，單次點位翻到股價上方不代表後續一定下跌，仍要留意訊號後的實際價格結果。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="S06.html">← 布林喇叭口</a>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="S08.html">凹洞量 →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

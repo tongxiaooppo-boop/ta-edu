@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DMI／ADX｜台股技術分析圖解</title>
+<meta name="description" content="用 +DI、−DI 比方向力道，再以 ADX 看趨勢是否明顯。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html" aria-current="page">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">技術指標</a> › I11</p>
+  <h1>DMI／ADX</h1>
+  <p class="lead">用 +DI、−DI 比方向力道，再以 ADX 看趨勢是否明顯。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I11_m.png" width="1080" height="1350"><img class="fig" src="../img/I11.png" width="1600" height="1000" loading="lazy" alt="DMI／ADX 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>DMI／ADX 是一組趨勢指標。+DI 與 −DI 比較近期向上、向下移動的相對力道，ADX 則用來衡量方向性是否明顯。</p>
+<p>+DI 高於 −DI，代表近期向上移動較占優勢；反過來則是向下移動較占優勢。ADX 本身不分多空，上漲或下跌趨勢增強時都可能升高。</p>
+</section>
+  <section><h2>怎麼算</h2><p>DMI 先比較今天與昨天的高點、低點。今天高點上移的幅度較大且為正時記為 +DM；今天低點下移的幅度較大且為正時記為 −DM；兩者相等時都記為 0。</p>
+<p>真實波幅 TR 會比較當日高低差、當日高點與昨收差距、當日低點與昨收差距，再取最大值。常用 14 日 Wilder 平滑法計算 ATR，將跳空造成的波動也納入。</p>
+<p>+DI＝100 × 14 日平滑 +DM ÷ ATR，−DI 也以平滑後的 −DM 除以 ATR 計算。兩條 DI 的差距相對總和可算出 DX，再將 DX 做 14 日 Wilder 平滑，就是 ADX。</p>
+<p><strong>本站挑實例用的條件</strong>：+DI 當天由下往上穿過 −DI，ADX 大於 25、也高於 3 天前，且收盤站在 20 日均線之上。訊號後 20 個交易日上漲 10% 以上算成功；若 20 日後下跌 8% 以上，且訊號後第 1 到第 10 個交易日內 +DI 再下穿 −DI，則算失靈。</p>
+</section>
+  <section><h2>怎麼看</h2><p>+DI 位在 −DI 上方時，可理解為近期上方方向力道較強；兩線交叉表示力量可能換邊，但不代表價格一定立刻反轉。</p>
+<p>ADX 常以 20 或 25 附近作為趨勢是否較明顯的觀察參考。ADX 往上代表方向性增強，往下則代表方向性減弱。</p>
+<p>判讀時可先看 DI 的相對位置，再看 ADX 是否走高。若收盤位置、均線與成交量也呈現相近方向，訊號資訊會較完整。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>ADX 上升不等於偏多，跌勢加速也可能讓 ADX 升高。多空方向仍要看 +DI、−DI 的位置與價格表現。</p>
+<p>橫盤時 DI 容易反覆交叉，可能剛出現轉強訊號又轉弱。此時若 ADX 偏低或沒有上升，交叉的參考性通常較有限。</p>
+<p>ADX 升到很高才注意到趨勢時，行情可能已走一段。單日跳空或劇烈波動也可能短暫推高指標，未必代表新趨勢形成。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>聯一光 3441</strong>　訊號日 2020-11-12
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I11_3441O_20201112_m.png" width="1080" height="1350"><img class="fig" src="../ex/I11_3441O_20201112.png" width="1600" height="1000" loading="lazy" alt="成功例 1：聯一光 2020-11-12"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+12.7%</dd></div><div><dt>外資近 20 日</dt><dd>−16 張</dd></div><div><dt>投信近 20 日</dt><dd>+0 張</dd></div><div><dt>融資近 20 日</dt><dd>−10.0%</dd></div><div><dt>最新月營收年增</dt><dd>−28.6%</dd></div><div><dt>近四季 EPS</dt><dd>-0.71 元</dd></div>  </dl>
+<p class="note">當時 +DI 上穿 −DI，ADX 為 38，且收盤在 20 日均線之上。外資同期小幅賣超，投信持平，融資餘額減少約一成，最新月營收年減近三成，近四季 EPS 為負。訊號後 20 個交易日漲幅超過本站成功門檻，顯示技術訊號與營收、獲利背景不一定同步。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>保瑞 6472</strong>　訊號日 2022-05-11
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I11_6472_20220511_m.png" width="1080" height="1350"><img class="fig" src="../ex/I11_6472_20220511.png" width="1600" height="1000" loading="lazy" alt="成功例 2：保瑞 2022-05-11"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+12.1%</dd></div><div><dt>外資近 20 日</dt><dd>+91 張</dd></div><div><dt>投信近 20 日</dt><dd>−31 張</dd></div><div><dt>融資近 20 日</dt><dd>−9.6%</dd></div><div><dt>最新月營收年增</dt><dd>+8.5%</dd></div><div><dt>近四季 EPS</dt><dd>12.77 元</dd></div>  </dl>
+<p class="note">當時 +DI 上穿 −DI，ADX 為 28且高於 3 天前，收盤也站在 20 日均線之上。外資同期買超，投信偏賣超，融資餘額減少近一成，最新月營收年增約 8%，近四季 EPS 為正。訊號後 20 個交易日漲幅達本站成功門檻，這個例子可用來對照不同籌碼方向同時存在的情況。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>合晶 6182</strong>　訊號日 2024-12-24
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I11_6182O_20241224_m.png" width="1080" height="1350"><img class="fig" src="../ex/I11_6182O_20241224.png" width="1600" height="1000" loading="lazy" alt="失靈例：合晶 2024-12-24"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>−17.3%</dd></div><div><dt>外資近 20 日</dt><dd>+404 張</dd></div><div><dt>投信近 20 日</dt><dd>+129 張</dd></div><div><dt>融資近 20 日</dt><dd>−4.6%</dd></div><div><dt>最新月營收年增</dt><dd>+0.1%</dd></div><div><dt>近四季 EPS</dt><dd>0.02 元</dd></div>  </dl>
+<p class="note">當時 +DI 上穿 −DI，ADX 顯示為 25且高於 3 天前，收盤位於 20 日均線之上。外資與投信同期都買超，融資餘額減少約 5%，最新月營收年增接近持平，近四季 EPS 很低。訊號後 10 日內 +DI 再下穿 −DI，且 20 日報酬跌幅超過本站失靈門檻；教訓是 DI 交叉與 ADX 門檻成立，仍可能不足以確認趨勢。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="I10.html">← 威廉指標</a>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="I12.html">CCI →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

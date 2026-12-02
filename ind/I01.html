@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>移動平均線 MA｜台股技術分析圖解</title>
+<meta name="description" content="把最近 n 天的收盤價平均起來畫成一條線，用來看價格大方向往哪走。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html" aria-current="page">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">技術指標</a> › I01</p>
+  <h1>移動平均線 MA</h1>
+  <p class="lead">把最近 n 天的收盤價平均起來畫成一條線，用來看價格大方向往哪走。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I01_m.png" width="1080" height="1350"><img class="fig" src="../img/I01.png" width="1600" height="1000" loading="lazy" alt="移動平均線 MA 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>移動平均線（MA）就是「最近 n 個交易日收盤價的平均」，每天往前滾動一格重算，所以叫「移動」。</p>
+<p>台股常用 5、10、20、60、120、240 日，俗稱週線、雙週線、月線、季線、半年線、年線（以交易日近似）。</p>
+</section>
+  <section><h2>怎麼算</h2><p>20 日均線＝最近 20 天收盤價加總 ÷ 20。明天再算時，加進明天的收盤、扣掉最舊那一天。</p>
+<p>所以均線會不會往上彎，只看「新加進來的收盤」有沒有比「被扣掉的那天」高——這就是社群說的<strong>扣抵</strong>。</p>
+<p>本站挑實例用的條件：前 5 個交易日，5、10、20 日均線的最高與最低差距都不超過當日股價 2%；今天收盤突破前 20 個交易日最高價、收紅，成交量至少是前一日 5 日均量的 1.5 倍。訊號後 20 個交易日上漲 10% 以上算成功；若未來 5 天最低收盤跌破訊號日最低價，且 20 天後下跌 5% 以上則算失靈。</p>
+</section>
+  <section><h2>怎麼看</h2><p>股價站在往上彎的均線之上，代表近期偏強；跌到往下彎的均線之下，代表偏弱。</p>
+<p>短均線由下往上穿過長均線叫<strong>黃金交叉</strong>，反過來叫<strong>死亡交叉</strong>；交叉是狀態改變，要配合原本趨勢一起看。</p>
+<p>5、10、20 日三條線擠在一起叫<strong>均線糾結</strong>，表示短中期成本接近，接下來往哪邊突破才是重點。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>盤整時均線來回交叉，每次都當新趨勢就會一直被假訊號打臉。</p>
+<p>多頭排列出現時，股價通常已經漲一段，排列本身看不出還剩多少空間。</p>
+<p>均線不是「一定撐得住」的地板，跳空大跌時會直接穿過去。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>台積電 2330</strong>　訊號日 2020-12-30
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I01_2330_20201230_m.png" width="1080" height="1350"><img class="fig" src="../ex/I01_2330_20201230.png" width="1600" height="1000" loading="lazy" alt="成功例 1：台積電 2020-12-30"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+14.3%</dd></div><div><dt>外資近 20 日</dt><dd>+22,239 張</dd></div><div><dt>投信近 20 日</dt><dd>+7,689 張</dd></div><div><dt>融資近 20 日</dt><dd>−10.9%</dd></div><div><dt>最新月營收年增</dt><dd>+15.7%</dd></div><div><dt>近四季 EPS</dt><dd>18.95 元</dd></div>  </dl>
+<p class="note">5、10、20 日均線先收斂，之後以明顯放量的紅 K 突破近 20 日高點。外資與投信同期都偏買超，融資餘額反而下降，最新月營收年增也維持正成長。籌碼沒有過度追價、量能又支持突破，後續趨勢得以延續。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>國巨 2327</strong>　訊號日 2017-01-05
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I01_2327_20170105_m.png" width="1080" height="1350"><img class="fig" src="../ex/I01_2327_20170105.png" width="1600" height="1000" loading="lazy" alt="成功例 2：國巨 2017-01-05"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+19.1%</dd></div><div><dt>外資近 20 日</dt><dd>−2,496 張</dd></div><div><dt>投信近 20 日</dt><dd>+277 張</dd></div><div><dt>融資近 20 日</dt><dd>+16.0%</dd></div><div><dt>最新月營收年增</dt><dd>+9.0%</dd></div><div><dt>近四季 EPS</dt><dd>5.58 元</dd></div>  </dl>
+<p class="note">短中期均線靠攏後向上突破，當天成交量高於近期均量。外資同期偏賣超，但投信小幅買超，融資餘額增加，最新月營收仍有正成長。這個例子顯示外資單一方向不是全部，突破後若買盤持續承接，型態仍可能走強。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>南亞 1303</strong>　訊號日 2018-11-19
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I01_1303_20181119_m.png" width="1080" height="1350"><img class="fig" src="../ex/I01_1303_20181119.png" width="1600" height="1000" loading="lazy" alt="失靈例：南亞 2018-11-19"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>−7.0%</dd></div><div><dt>外資近 20 日</dt><dd>−3,062 張</dd></div><div><dt>投信近 20 日</dt><dd>−207 張</dd></div><div><dt>融資近 20 日</dt><dd>−41.2%</dd></div><div><dt>最新月營收年增</dt><dd>+5.6%</dd></div><div><dt>近四季 EPS</dt><dd>8.37 元</dd></div>  </dl>
+<p class="note">均線糾結後雖然帶量突破前高，但不久就跌破訊號日低點。外資與投信同期都偏賣超，融資餘額明顯下降，最新月營收雖仍成長卻沒有扭轉價格弱勢。讀者可學到，突破當天的量能不等於趨勢確認，後續能否守住突破區與籌碼方向都要再觀察。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<span></span>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="I02.html">EMA →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

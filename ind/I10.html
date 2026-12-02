@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>威廉指標｜台股技術分析圖解</title>
+<meta name="description" content="用收盤價在近期高低區間的位置，觀察短線強弱變化。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html" aria-current="page">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">技術指標</a> › I10</p>
+  <h1>威廉指標</h1>
+  <p class="lead">用收盤價在近期高低區間的位置，觀察短線強弱變化。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I10_m.png" width="1080" height="1350"><img class="fig" src="../img/I10.png" width="1600" height="1000" loading="lazy" alt="威廉指標 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>威廉指標以收盤價距離近期最高價與最低價的位置計算，數值範圍通常是 −100 到 0。</p>
+<p>數值越接近 0，代表收盤越靠近近期區間上緣；越接近 −100，代表收盤越靠近區間下緣。</p>
+<p>常見設定是 14 日，也有人使用 9 日。部分軟體會改用 0 到 100 的刻度，使用前要先確認數值方向。</p>
+</section>
+  <section><h2>怎麼算</h2><p>%R＝−100 ×（近 n 日最高價−收盤價）÷（近 n 日最高價−近 n 日最低價）。n 代表回看天數，常用 14 日。</p>
+<p>若收盤剛好是這段期間最高價，%R 為 0；若收盤剛好是最低價，%R 為 −100。</p>
+<p>每個交易日都會重新納入最新高低價，因此指標反映的是收盤在近期價格區間中的相對位置，不是股價漲跌幅。</p>
+<p>本站挑實例用的條件：14 日威廉指標由低於 −80 上穿 −80，且 60 日均線高於 5 個交易日前，代表季線正往上。訊號後 20 個交易日收盤報酬上漲 8% 以上算成功，下跌 8% 以上算失靈。</p>
+</section>
+  <section><h2>怎麼看</h2><p>%R 在 −20 以上，社群常見說法是進入超買區；在 −80 以下則常被視為超賣區。這些區域描述的是近期位置，不是立即反轉的保證。</p>
+<p>指標從 −80 下方回到 −80 上方，表示收盤已離開近期區間下緣，短線位置有所改善。</p>
+<p>強勢股可能長時間停在 −20 以上，弱勢股也可能久留在 −80 以下。可搭配均線方向、成交量與支撐壓力，觀察價格是否真的轉強。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>把超買直接當成下跌訊號，容易錯過持續走強的行情。指標停在高檔，反而可能表示買盤仍偏強。</p>
+<p>跌勢中從 −80 下方上穿，只代表收盤暫時回到區間中段，仍可能只是反彈後再走弱。</p>
+<p>威廉指標和 KD 的原始 RSV 都在看近期高低區間的位置，兩者一起使用時，不能誤以為得到了兩個完全獨立的確認。</p>
+<p>不同軟體的刻度可能相反或改成 0 到 100，若沒先核對設定，超買超賣的判讀會顛倒。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>聯發科 2454</strong>　訊號日 2026-04-08
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I10_2454_20260408_m.png" width="1080" height="1350"><img class="fig" src="../ex/I10_2454_20260408.png" width="1600" height="1000" loading="lazy" alt="成功例 1：聯發科 2026-04-08"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+113.8%</dd></div><div><dt>外資近 20 日</dt><dd>−20,017 張</dd></div><div><dt>投信近 20 日</dt><dd>−4,656 張</dd></div><div><dt>融資近 20 日</dt><dd>+14.4%</dd></div><div><dt>最新月營收年增</dt><dd>−8.1%</dd></div><div><dt>近四季 EPS</dt><dd>66.17 元</dd></div>  </dl>
+<p class="note">當時 %R14 自超賣區回到 −80 上方，60 日均線也維持上彎，價格先出現短線修復訊號。外資與投信同期偏賣、融資增加，最新月營收年增也為負，背景並不完全配合。後續仍走強，顯示指標反映的是價格轉折，籌碼與基本面要另外追蹤。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>欣興 3037</strong>　訊號日 2025-11-24
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I10_3037_20251124_m.png" width="1080" height="1350"><img class="fig" src="../ex/I10_3037_20251124.png" width="1600" height="1000" loading="lazy" alt="成功例 2：欣興 2025-11-24"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+31.2%</dd></div><div><dt>外資近 20 日</dt><dd>+28,433 張</dd></div><div><dt>投信近 20 日</dt><dd>−2,180 張</dd></div><div><dt>融資近 20 日</dt><dd>+13.3%</dd></div><div><dt>最新月營收年增</dt><dd>+8.1%</dd></div><div><dt>近四季 EPS</dt><dd>2.10 元</dd></div>  </dl>
+<p class="note">當時指標由低檔上穿 −80，且季線向上，表示回檔後重新回到近期區間中段。外資同期明顯買超，月營收年增為正，雖然投信偏賣、融資增加，整體背景仍有部分支撐。價格後續延續上行，讓低檔回升訊號獲得確認。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>大立光 3008</strong>　訊號日 2022-03-10
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I10_3008_20220310_m.png" width="1080" height="1350"><img class="fig" src="../ex/I10_3008_20220310.png" width="1600" height="1000" loading="lazy" alt="失靈例：大立光 2022-03-10"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>−18.1%</dd></div><div><dt>外資近 20 日</dt><dd>−962 張</dd></div><div><dt>投信近 20 日</dt><dd>+120 張</dd></div><div><dt>融資近 20 日</dt><dd>−7.6%</dd></div><div><dt>最新月營收年增</dt><dd>−18.8%</dd></div><div><dt>近四季 EPS</dt><dd>152.78 元</dd></div>  </dl>
+<p class="note">當時 %R14 雖然上穿 −80，60 日均線也比 5 個交易日前高，但訊號出現在偏弱背景中。外資偏賣、融資下降，最新月營收年增明顯為負，顯示市場仍缺乏足夠承接力。後續價格續弱，教訓是超賣區回升不等於跌勢結束，還要觀察趨勢與背景是否同步改善。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="I09.html">← OBV</a>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="I11.html">DMI／ADX →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>

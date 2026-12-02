@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MACD｜台股技術分析圖解</title>
+<meta name="description" content="比較快慢均線的距離與變化，觀察趨勢與動能。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">台股技術分析圖解</a>
+  <nav class="chapters" aria-label="章節">
+    <a href="../term/index.html">基本術語</a>
+    <a href="../ind/index.html" aria-current="page">技術指標</a>
+    <a href="../pat/index.html">K 線型態</a>
+    <a href="../var/index.html">社群常見變形</a>
+    <a href="../strat/index.html">實戰策略</a>
+  </nav>
+</header>
+<main>
+<article class="page">
+  <p class="crumb"><a href="index.html">技術指標</a> › I06</p>
+  <h1>MACD</h1>
+  <p class="lead">比較快慢均線的距離與變化，觀察趨勢與動能。</p>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I06_m.png" width="1080" height="1350"><img class="fig" src="../img/I06.png" width="1600" height="1000" loading="lazy" alt="MACD 示意圖"></picture>
+    <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
+  <section><h2>是什麼</h2><p>MACD 是用兩條不同速度的指數移動平均線比較價格變化的指標，常用來看趨勢方向與動能有沒有加快或減弱。</p>
+<p>它主要包含 DIF、訊號線與柱狀體。DIF 反映快慢均線的距離，訊號線是 DIF 的平滑線，柱狀體則顯示兩者之間的差距。</p>
+</section>
+  <section><h2>怎麼算</h2><p>先用收盤價計算不同期間的 EMA。EMA 今日值＝今日收盤價×權重＋昨日 EMA×（1−權重），常用權重為 2÷（期間＋1），因此較新的價格影響較大。</p>
+<p>常見參數是 12、26、9。DIF＝12 日 EMA−26 日 EMA，訊號線＝DIF 的 9 日 EMA，柱狀體＝DIF−訊號線。</p>
+<p>部分看盤軟體把訊號線直接標成 MACD，也有軟體把柱狀體畫成兩倍數值。判讀前要先確認圖例與數值定義，不要只看柱子的顏色。</p>
+<p>本站挑實例用的條件是 DIF 由下往上穿過訊號線，兩條線都在零軸上方，且收盤價高於 60 日均線。訊號後 20 個交易日報酬達 10% 以上算成功；若 20 個交易日報酬跌幅達 8% 以上，且接下來 1−5 個交易日柱狀體曾轉負，則列為失靈。</p>
+</section>
+  <section><h2>怎麼看</h2><p>DIF 在零軸上方，表示短期 EMA 高於長期 EMA，近期趨勢相對偏強；DIF 在零軸下方則代表短期價格相對偏弱。</p>
+<p>DIF 由下往上穿過訊號線，代表短期動能轉強，社群常見說法稱為<strong>黃金交叉</strong>。反向跌破則是動能轉弱，但都要先看交叉發生在零軸哪一側。</p>
+<p>正柱變長表示上漲動能相對擴大，正柱縮短只是動能放慢，股價仍可能繼續上漲。負柱絕對值縮小也只代表跌勢減速，不等於已經轉多。</p>
+<p>兩線都在零軸上方後出現向下交叉，常可視為上升趨勢中的回檔觀察；兩線都在零軸下方的向上交叉，則可能只是下跌趨勢裡的短暫反彈。</p>
+</section>
+  <section><h2>常見誤解與失靈</h2><p>零軸附近常會反覆交叉，盤整股容易出現一連串假訊號。只看一次交叉，容易把震盪誤認成新趨勢。</p>
+<p>MACD 和均線都由價格算出來，兩者同時轉強不是兩份互不相關的證據。搭配成交量、價格高低點與整體市場環境，較能看出訊號品質。</p>
+<p>看到正柱縮短就判定股價必跌，是把動能減弱誤當成價格反轉。柱狀體先變化，價格方向未必會立刻改變。</p>
+<p>背離只能提醒趨勢可能變弱，不能預告確切轉折日。若價格仍持續創高或創低，過早把背離當成結論容易錯過趨勢延續。</p>
+</section>
+  <section class="examples">
+    <h2>台股真實例子</h2>
+    <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
+    <figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 1</span>
+    <strong>台積電 2330</strong>　訊號日 2025-09-09
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I06_2330_20250909_m.png" width="1080" height="1350"><img class="fig" src="../ex/I06_2330_20250909.png" width="1600" height="1000" loading="lazy" alt="成功例 1：台積電 2025-09-09"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+18.5%</dd></div><div><dt>外資近 20 日</dt><dd>+5,359 張</dd></div><div><dt>投信近 20 日</dt><dd>−1,272 張</dd></div><div><dt>融資近 20 日</dt><dd>−4.4%</dd></div><div><dt>最新月營收年增</dt><dd>+25.8%</dd></div><div><dt>近四季 EPS</dt><dd>56.31 元</dd></div>  </dl>
+<p class="note">零軸上方的 DIF 向上穿過訊號線，收盤也維持在 60 日均線之上，原本的多頭結構沒有被破壞。外資同期小幅買超、投信賣超，融資餘額下降，最新月營收年增超過兩成。後續走強顯示這次交叉與既有趨勢一致，但籌碼並非完全同向。</p></figure>
+<figure class="example ok">
+  <figcaption>
+    <span class="tag">成功例 2</span>
+    <strong>欣興 3037</strong>　訊號日 2019-03-14
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I06_3037_20190314_m.png" width="1080" height="1350"><img class="fig" src="../ex/I06_3037_20190314.png" width="1600" height="1000" loading="lazy" alt="成功例 2：欣興 2019-03-14"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>+43.5%</dd></div><div><dt>外資近 20 日</dt><dd>−4,105 張</dd></div><div><dt>投信近 20 日</dt><dd>+10,633 張</dd></div><div><dt>融資近 20 日</dt><dd>+8.9%</dd></div><div><dt>最新月營收年增</dt><dd>+4.4%</dd></div><div><dt>近四季 EPS</dt><dd>1.19 元</dd></div>  </dl>
+<p class="note">DIF 與訊號線都在零軸上方交叉，柱狀體由負轉正，反映短期動能重新增溫。投信同期明顯買超，但外資賣超、融資增加，最新月營收年增幅度不高。後續上漲說明價格趨勢與部分法人動向較有支持，也提醒籌碼分歧時不能只看單一數字。</p></figure>
+<figure class="example fail">
+  <figcaption>
+    <span class="tag">失靈例</span>
+    <strong>南亞 1303</strong>　訊號日 2026-02-24
+  </figcaption>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I06_1303_20260224_m.png" width="1080" height="1350"><img class="fig" src="../ex/I06_1303_20260224.png" width="1600" height="1000" loading="lazy" alt="失靈例：南亞 2026-02-24"></picture>
+  <dl class="facts">
+<div><dt>20 日後漲跌</dt><dd>−17.6%</dd></div><div><dt>外資近 20 日</dt><dd>+156,928 張</dd></div><div><dt>投信近 20 日</dt><dd>+16,261 張</dd></div><div><dt>融資近 20 日</dt><dd>−13.6%</dd></div><div><dt>最新月營收年增</dt><dd>+11.8%</dd></div><div><dt>近四季 EPS</dt><dd>-0.01 元</dd></div>  </dl>
+<p class="note">零軸上方的向上交叉出現時，外資與投信同期都大幅買超，融資餘額則下降。雖然最新月營收仍有年增，近四季 EPS 合計卻是負值，交叉後不久柱狀體又回到負值。這個例子提醒讀者，零軸上交叉仍可能失靈，應持續確認動能是否延續與基本面是否出現壓力。</p></figure>
+
+  </section>
+  <nav class="pager" aria-label="上一篇／下一篇">
+<a class="prev" href="I05.html">← RSI</a>  <a class="up" href="index.html">目錄</a>
+<a class="next" href="I07.html">布林通道 →</a></nav>
+
+</article>
+</main>
+<footer class="foot">
+  <p>本站僅供教學，非投資建議。實例與回測皆為歷史資料，不代表未來表現。</p>
+  <p><a href="../about.html">資料來源與已知限制</a></p>
+</footer>
+</body>
+</html>
