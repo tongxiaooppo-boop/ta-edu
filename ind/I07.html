@@ -25,7 +25,7 @@
   <p class="crumb"><a href="index.html">技術指標</a> › I07</p>
   <h1>布林通道</h1>
   <p class="lead">用近期價格的平均與波動範圍，畫出會伸縮的通道。</p>
-  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I07_m.png" width="1080" height="1350"><img class="fig" src="../img/I07.png" width="1600" height="1000" loading="lazy" alt="布林通道 示意圖"></picture>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I07_m.png" width="1080" height="1440"><img class="fig" src="../img/I07.png" width="1600" height="1000" fetchpriority="high" alt="布林通道 示意圖"></picture>
     <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
   <section><h2>是什麼</h2><p>布林通道由中軌、上軌與下軌組成。中軌是移動平均線，上下軌則依近期價格波動大小向外延伸。</p>
 <p>通道變窄代表近期股價波動收斂，變寬代表波動正在放大。它主要用來觀察價格是否可能進入趨勢，不會直接預告上漲或下跌。</p>
@@ -39,39 +39,44 @@
 <p>通道收窄後若股價突破區間、通道同步擴張，表示原本的整理可能轉為趨勢。突破方向仍要由價格、成交量與後續是否站穩來確認。</p>
 <p>股價沿著上軌走不一定是過熱，強勢趨勢可能持續貼著上軌上行。反過來，沿下軌走也可能表示賣壓仍在。</p>
 </section>
-  <section><h2>常見誤解與失靈</h2><p>碰到上軌不等於一定要回跌，碰到下軌也不等於一定會反彈。軌道位置要連同中軌方向與原本趨勢一起看。</p>
-<p>通道收窄只表示波動變小，可能向上突破、向下跌破，也可能繼續橫盤。只因收口就預設方向，容易誤判。</p>
-<p>常見的約 95% 範圍說法不能當成股價必定留在通道內的保證。行情急變、跳空或強勢趨勢時，價格可以在軌外停留一段時間。</p>
+<section class="tip">
+  <div class="tip-head"><img src="../img/home/k.png" width="56" height="56" loading="lazy" alt=""><h2>常見誤解與失靈</h2></div>
+  <ul><li>碰到上軌不等於一定要回跌，碰到下軌也不等於一定會反彈。軌道位置要連同中軌方向與原本趨勢一起看。</li><li>通道收窄只表示波動變小，可能向上突破、向下跌破，也可能繼續橫盤。只因收口就預設方向，容易誤判。</li><li>常見的約 95% 範圍說法不能當成股價必定留在通道內的保證。行情急變、跳空或強勢趨勢時，價格可以在軌外停留一段時間。</li></ul>
 </section>
   <section class="examples">
     <h2>台股真實例子</h2>
     <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
-    <figure class="example ok">
+    <ul class="cmp" aria-label="實例結果比較">
+  <li class="ok"><a href="#success1"><span class="tag">成功例 1</span><span class="who">聯發科</span><b>+18.8%</b></a></li>
+  <li class="ok"><a href="#success2"><span class="tag">成功例 2</span><span class="who">欣興</span><b>+17.3%</b></a></li>
+  <li class="fail"><a href="#fail1"><span class="tag">失靈例</span><span class="who">大立光</span><b>−12.1%</b></a></li>
+</ul>
+<figure class="example ok" id="success1">
   <figcaption>
-    <span class="tag">成功例 1</span>
-    <strong>聯發科 2454</strong>　訊號日 2026-01-02
+    <span class="who"><span class="tag">成功例 1</span><strong>聯發科 2454</strong><small>訊號日 2026-01-02</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>+18.8%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/I07_2454_20260102_m.png" width="1080" height="1350"><img class="fig" src="../ex/I07_2454_20260102.png" width="1600" height="1000" loading="lazy" alt="成功例 1：聯發科 2026-01-02"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I07_2454_20260102_m.png" width="1080" height="1440"><img class="fig" src="../ex/I07_2454_20260102.png" width="1600" height="1000" loading="lazy" alt="成功例 1：聯發科 2026-01-02"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>+18.8%</dd></div><div><dt>外資近 20 日</dt><dd>−4,024 張</dd></div><div><dt>投信近 20 日</dt><dd>+4,757 張</dd></div><div><dt>融資近 20 日</dt><dd>+7.3%</dd></div><div><dt>最新月營收年增</dt><dd>+3.7%</dd></div><div><dt>近四季 EPS</dt><dd>66.71 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>−4,024 張</dd></div><div><dt>投信近 20 日</dt><dd>+4,757 張</dd></div><div><dt>融資近 20 日</dt><dd>+7.3%</dd></div><div><dt>最新月營收年增</dt><dd>+3.7%</dd></div><div><dt>近四季 EPS</dt><dd>66.71 元</dd></div>  </dl>
 <p class="note">訊號前通道已明顯收窄，當天以放大的成交量越過上軌與近期高點。投信同期明顯買超，外資則賣超，融資增加，最新月營收年增幅度不高。突破後價格仍能維持強勢並推動通道擴張，顯示單一籌碼面訊號不必然決定短線趨勢。</p></figure>
-<figure class="example ok">
+<figure class="example ok" id="success2">
   <figcaption>
-    <span class="tag">成功例 2</span>
-    <strong>欣興 3037</strong>　訊號日 2017-03-16
+    <span class="who"><span class="tag">成功例 2</span><strong>欣興 3037</strong><small>訊號日 2017-03-16</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>+17.3%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/I07_3037_20170316_m.png" width="1080" height="1350"><img class="fig" src="../ex/I07_3037_20170316.png" width="1600" height="1000" loading="lazy" alt="成功例 2：欣興 2017-03-16"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I07_3037_20170316_m.png" width="1080" height="1440"><img class="fig" src="../ex/I07_3037_20170316.png" width="1600" height="1000" loading="lazy" alt="成功例 2：欣興 2017-03-16"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>+17.3%</dd></div><div><dt>外資近 20 日</dt><dd>+11,276 張</dd></div><div><dt>投信近 20 日</dt><dd>+0 張</dd></div><div><dt>融資近 20 日</dt><dd>−3.7%</dd></div><div><dt>最新月營收年增</dt><dd>+9.9%</dd></div><div><dt>近四季 EPS</dt><dd>0.12 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>+11,276 張</dd></div><div><dt>投信近 20 日</dt><dd>+0 張</dd></div><div><dt>融資近 20 日</dt><dd>−3.7%</dd></div><div><dt>最新月營收年增</dt><dd>+9.9%</dd></div><div><dt>近四季 EPS</dt><dd>0.12 元</dd></div>  </dl>
 <p class="note">訊號出現在收窄通道後的帶量突破，價格同時跨過近期整理區高點。外資同期累計買超，融資減少，月營收維持年增，投信買賣接近持平。量價突破與籌碼偏多相互呼應，後續趨勢得以延續。</p></figure>
-<figure class="example fail">
+<figure class="example fail" id="fail1">
   <figcaption>
-    <span class="tag">失靈例</span>
-    <strong>大立光 3008</strong>　訊號日 2025-10-07
+    <span class="who"><span class="tag">失靈例</span><strong>大立光 3008</strong><small>訊號日 2025-10-07</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>−12.1%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/I07_3008_20251007_m.png" width="1080" height="1350"><img class="fig" src="../ex/I07_3008_20251007.png" width="1600" height="1000" loading="lazy" alt="失靈例：大立光 2025-10-07"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I07_3008_20251007_m.png" width="1080" height="1440"><img class="fig" src="../ex/I07_3008_20251007.png" width="1600" height="1000" loading="lazy" alt="失靈例：大立光 2025-10-07"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>−12.1%</dd></div><div><dt>外資近 20 日</dt><dd>+374 張</dd></div><div><dt>投信近 20 日</dt><dd>−349 張</dd></div><div><dt>融資近 20 日</dt><dd>−6.4%</dd></div><div><dt>最新月營收年增</dt><dd>−15.0%</dd></div><div><dt>近四季 EPS</dt><dd>170.69 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>+374 張</dd></div><div><dt>投信近 20 日</dt><dd>−349 張</dd></div><div><dt>融資近 20 日</dt><dd>−6.4%</dd></div><div><dt>最新月營收年增</dt><dd>−15.0%</dd></div><div><dt>近四季 EPS</dt><dd>170.69 元</dd></div>  </dl>
 <p class="note">訊號同樣符合收窄後帶量突破上軌的型態，但不久後收盤跌回中軌下方。外資小幅買超、投信賣超、融資減少，最新月營收年減。這個例子提醒讀者，突破當天的量能不代表一定站穩，若很快跌破中軌，原本的強勢判讀就要重新檢視。</p></figure>
 
   </section>

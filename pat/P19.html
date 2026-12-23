@@ -25,7 +25,7 @@
   <p class="crumb"><a href="index.html">K 線型態</a> › P19</p>
   <h1>向上突破缺口</h1>
   <p class="lead">股價帶量跳過整理區壓力，留下前一天最高價與當天最低價之間的空白帶。</p>
-  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/P19_m.png" width="1080" height="1350"><img class="fig" src="../img/P19.png" width="1600" height="1000" loading="lazy" alt="向上突破缺口 示意圖"></picture>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/P19_m.png" width="1080" height="1440"><img class="fig" src="../img/P19.png" width="1600" height="1000" fetchpriority="high" alt="向上突破缺口 示意圖"></picture>
     <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
   <section><h2>是什麼</h2><p>向上突破缺口是股價整理一段時間後，當天最低價直接高過前一天最高價，兩個價位之間形成沒有成交的價格空檔。</p>
 <p>缺口若同時跨過整理區箱頂，表示價格一次越過原本的壓力位置。搭配明顯放量，型態的辨識度通常較高。</p>
@@ -38,39 +38,44 @@
 <p>缺口帶可視為一段需要追蹤的價格區域。價格回到缺口內時，代表突破的強度需要重新檢視。</p>
 <p>量能要和近期均量相比，不宜只看成交張數。成交活絡的股票原本量就大，用倍數觀察較容易判斷是否真的放大。</p>
 </section>
-  <section><h2>常見誤解與失靈</h2><p>跳空不一定就是轉強，除權息或短期開盤情緒也可能造成價格空檔。仍要確認缺口是否越過整理區壓力，收盤是否站穩。</p>
-<p>放量跳高也可能只是短暫波動，若價格很快跌破缺口下緣，原本的突破條件就不再完整。</p>
-<p>缺口出現時，股價可能已離短期成本有一段距離。型態只能描述價格位置與強弱，不能推算後續一定還有多少漲幅。</p>
+<section class="tip">
+  <div class="tip-head"><img src="../img/home/k.png" width="56" height="56" loading="lazy" alt=""><h2>常見誤解與失靈</h2></div>
+  <ul><li>跳空不一定就是轉強，除權息或短期開盤情緒也可能造成價格空檔。仍要確認缺口是否越過整理區壓力，收盤是否站穩。</li><li>放量跳高也可能只是短暫波動，若價格很快跌破缺口下緣，原本的突破條件就不再完整。</li><li>缺口出現時，股價可能已離短期成本有一段距離。型態只能描述價格位置與強弱，不能推算後續一定還有多少漲幅。</li></ul>
 </section>
   <section class="examples">
     <h2>台股真實例子</h2>
     <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
-    <figure class="example ok">
+    <ul class="cmp" aria-label="實例結果比較">
+  <li class="ok"><a href="#success1"><span class="tag">成功例 1</span><span class="who">日月光投控</span><b>+15.5%</b></a></li>
+  <li class="ok"><a href="#success2"><span class="tag">成功例 2</span><span class="who">華通</span><b>+12.6%</b></a></li>
+  <li class="fail"><a href="#fail1"><span class="tag">失靈例</span><span class="who">緯創</span><b>−8.7%</b></a></li>
+</ul>
+<figure class="example ok" id="success1">
   <figcaption>
-    <span class="tag">成功例 1</span>
-    <strong>日月光投控 3711</strong>　訊號日 2023-05-18
+    <span class="who"><span class="tag">成功例 1</span><strong>日月光投控 3711</strong><small>訊號日 2023-05-18</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>+15.5%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/P19_3711_20230518_m.png" width="1080" height="1350"><img class="fig" src="../ex/P19_3711_20230518.png" width="1600" height="1000" loading="lazy" alt="成功例 1：日月光投控 2023-05-18"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/P19_3711_20230518_m.png" width="1080" height="1440"><img class="fig" src="../ex/P19_3711_20230518.png" width="1600" height="1000" loading="lazy" alt="成功例 1：日月光投控 2023-05-18"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>+15.5%</dd></div><div><dt>外資近 20 日</dt><dd>−7,751 張</dd></div><div><dt>投信近 20 日</dt><dd>−10,073 張</dd></div><div><dt>融資近 20 日</dt><dd>−13.4%</dd></div><div><dt>最新月營收年增</dt><dd>−11.0%</dd></div><div><dt>近四季 EPS</dt><dd>12.87 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>−7,751 張</dd></div><div><dt>投信近 20 日</dt><dd>−10,073 張</dd></div><div><dt>融資近 20 日</dt><dd>−13.4%</dd></div><div><dt>最新月營收年增</dt><dd>−11.0%</dd></div><div><dt>近四季 EPS</dt><dd>12.87 元</dd></div>  </dl>
 <p class="note">當時以帶量紅 K 跳過整理區箱頂，並留下向上缺口，依本站先觸及規則歸類為成功。外資與投信近 20 日都偏賣超，融資餘額下降逾一成，最新月營收年增則為負。這個例子顯示，型態成立時的籌碼與營收背景不一定完全一致。</p></figure>
-<figure class="example ok">
+<figure class="example ok" id="success2">
   <figcaption>
-    <span class="tag">成功例 2</span>
-    <strong>華通 2313</strong>　訊號日 2017-07-24
+    <span class="who"><span class="tag">成功例 2</span><strong>華通 2313</strong><small>訊號日 2017-07-24</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>+12.6%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/P19_2313_20170724_m.png" width="1080" height="1350"><img class="fig" src="../ex/P19_2313_20170724.png" width="1600" height="1000" loading="lazy" alt="成功例 2：華通 2017-07-24"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/P19_2313_20170724_m.png" width="1080" height="1440"><img class="fig" src="../ex/P19_2313_20170724.png" width="1600" height="1000" loading="lazy" alt="成功例 2：華通 2017-07-24"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>+12.6%</dd></div><div><dt>外資近 20 日</dt><dd>+27,755 張</dd></div><div><dt>投信近 20 日</dt><dd>+2,240 張</dd></div><div><dt>融資近 20 日</dt><dd>−23.9%</dd></div><div><dt>最新月營收年增</dt><dd>+27.8%</dd></div><div><dt>近四季 EPS</dt><dd>1.47 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>+27,755 張</dd></div><div><dt>投信近 20 日</dt><dd>+2,240 張</dd></div><div><dt>融資近 20 日</dt><dd>−23.9%</dd></div><div><dt>最新月營收年增</dt><dd>+27.8%</dd></div><div><dt>近四季 EPS</dt><dd>1.47 元</dd></div>  </dl>
 <p class="note">當時股價帶量跳空越過箱頂，最低價高於前一天高點，符合向上突破缺口的條件，並先達本站設定目標。外資近 20 日買超逾 27,000 張，投信也偏買超，融資餘額下降逾兩成，最新月營收年增為正。這些背景資訊可與價格型態一併查看，但不能單獨當成判斷依據。</p></figure>
-<figure class="example fail">
+<figure class="example fail" id="fail1">
   <figcaption>
-    <span class="tag">失靈例</span>
-    <strong>緯創 3231</strong>　訊號日 2025-06-25
+    <span class="who"><span class="tag">失靈例</span><strong>緯創 3231</strong><small>訊號日 2025-06-25</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>−8.7%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/P19_3231_20250625_m.png" width="1080" height="1350"><img class="fig" src="../ex/P19_3231_20250625.png" width="1600" height="1000" loading="lazy" alt="失靈例：緯創 2025-06-25"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/P19_3231_20250625_m.png" width="1080" height="1440"><img class="fig" src="../ex/P19_3231_20250625.png" width="1600" height="1000" loading="lazy" alt="失靈例：緯創 2025-06-25"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>−8.7%</dd></div><div><dt>外資近 20 日</dt><dd>+11,190 張</dd></div><div><dt>投信近 20 日</dt><dd>+33,741 張</dd></div><div><dt>融資近 20 日</dt><dd>+15.8%</dd></div><div><dt>最新月營收年增</dt><dd>+162.1%</dd></div><div><dt>近四季 EPS</dt><dd>6.72 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>+11,190 張</dd></div><div><dt>投信近 20 日</dt><dd>+33,741 張</dd></div><div><dt>融資近 20 日</dt><dd>+15.8%</dd></div><div><dt>最新月營收年增</dt><dd>+162.1%</dd></div><div><dt>近四季 EPS</dt><dd>6.72 元</dd></div>  </dl>
 <p class="note">當時雖有帶量缺口越過整理區，卻先跌破缺口下緣下方的防守位置，因此依本站規則歸類為失靈。外資與投信近 20 日都偏買超，融資餘額增加，最新月營收年增率很高。讀者可學到，法人買超或營收成長不能取代風險判準，缺口下緣是否被跌破仍要留意。</p></figure>
 
   </section>

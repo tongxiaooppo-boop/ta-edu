@@ -25,7 +25,7 @@
   <p class="crumb"><a href="index.html">技術指標</a> › I02</p>
   <h1>EMA</h1>
   <p class="lead">讓近期收盤價權重較高的平均線，反應價格變化較快。</p>
-  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I02_m.png" width="1080" height="1350"><img class="fig" src="../img/I02.png" width="1600" height="1000" loading="lazy" alt="EMA 示意圖"></picture>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I02_m.png" width="1080" height="1440"><img class="fig" src="../img/I02.png" width="1600" height="1000" fetchpriority="high" alt="EMA 示意圖"></picture>
     <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
   <section><h2>是什麼</h2><p>指數移動平均線（EMA）也是移動平均線，但會給近期收盤價較高權重，較早的價格權重會逐日遞減。</p>
 <p>相較於同期間的簡單移動平均線，EMA 對新價格通常更敏感，常用來觀察短期趨勢是否轉強或轉弱。</p>
@@ -39,39 +39,44 @@
 <p>短期 EMA 由下往上穿過長期 EMA，常被稱為<strong>黃金交叉</strong>；由上往下穿過則是<strong>死亡交叉</strong>。交叉最好連同長期均線方向一起看。</p>
 <p>若 26 日 EMA 本身仍在下彎，短期線上穿可能只是跌深反彈；若長期線也往上，訊號和原有趨勢較一致。</p>
 </section>
-  <section><h2>常見誤解與失靈</h2><p>EMA 反應快不代表能預測未來，盤整時價格上下震盪，反而可能比簡單移動平均線出現更多交叉。</p>
-<p>急漲或急跌後才出現交叉時，價格可能已經走了一段，不能把交叉當成剛起漲或剛轉空的保證。</p>
-<p>不同平台的起算方式、資料長度與調整設定可能不同，直接比較交叉日期或數值前，要先確認參數一致。</p>
+<section class="tip">
+  <div class="tip-head"><img src="../img/home/k.png" width="56" height="56" loading="lazy" alt=""><h2>常見誤解與失靈</h2></div>
+  <ul><li>EMA 反應快不代表能預測未來，盤整時價格上下震盪，反而可能比簡單移動平均線出現更多交叉。</li><li>急漲或急跌後才出現交叉時，價格可能已經走了一段，不能把交叉當成剛起漲或剛轉空的保證。</li><li>不同平台的起算方式、資料長度與調整設定可能不同，直接比較交叉日期或數值前，要先確認參數一致。</li></ul>
 </section>
   <section class="examples">
     <h2>台股真實例子</h2>
     <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
-    <figure class="example ok">
+    <ul class="cmp" aria-label="實例結果比較">
+  <li class="ok"><a href="#success1"><span class="tag">成功例 1</span><span class="who">台積電</span><b>+18.8%</b></a></li>
+  <li class="ok"><a href="#success2"><span class="tag">成功例 2</span><span class="who">國巨</span><b>+27.0%</b></a></li>
+  <li class="fail"><a href="#fail1"><span class="tag">失靈例</span><span class="who">南亞</span><b>−10.3%</b></a></li>
+</ul>
+<figure class="example ok" id="success1">
   <figcaption>
-    <span class="tag">成功例 1</span>
-    <strong>台積電 2330</strong>　訊號日 2026-04-08
+    <span class="who"><span class="tag">成功例 1</span><strong>台積電 2330</strong><small>訊號日 2026-04-08</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>+18.8%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/I02_2330_20260408_m.png" width="1080" height="1350"><img class="fig" src="../ex/I02_2330_20260408.png" width="1600" height="1000" loading="lazy" alt="成功例 1：台積電 2026-04-08"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I02_2330_20260408_m.png" width="1080" height="1440"><img class="fig" src="../ex/I02_2330_20260408.png" width="1600" height="1000" loading="lazy" alt="成功例 1：台積電 2026-04-08"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>+18.8%</dd></div><div><dt>外資近 20 日</dt><dd>−124,480 張</dd></div><div><dt>投信近 20 日</dt><dd>+2,107 張</dd></div><div><dt>融資近 20 日</dt><dd>+6.0%</dd></div><div><dt>最新月營收年增</dt><dd>+36.8%</dd></div><div><dt>近四季 EPS</dt><dd>66.26 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>−124,480 張</dd></div><div><dt>投信近 20 日</dt><dd>+2,107 張</dd></div><div><dt>融資近 20 日</dt><dd>+6.0%</dd></div><div><dt>最新月營收年增</dt><dd>+36.8%</dd></div><div><dt>近四季 EPS</dt><dd>66.26 元</dd></div>  </dl>
 <p class="note">型態出現時，12 日 EMA 上穿 26 日 EMA，較長的 EMA 上彎，收盤也在 60 日均線之上。背景欄顯示外資同期明顯賣超、投信小幅買超，融資增加，最新營收年增偏高。後續走勢延續上行，表示當時交叉與中期趨勢及營收動能同向，但外資賣超也提醒不能只看單一籌碼。</p></figure>
-<figure class="example ok">
+<figure class="example ok" id="success2">
   <figcaption>
-    <span class="tag">成功例 2</span>
-    <strong>國巨 2327</strong>　訊號日 2018-03-07
+    <span class="who"><span class="tag">成功例 2</span><strong>國巨 2327</strong><small>訊號日 2018-03-07</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>+27.0%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/I02_2327_20180307_m.png" width="1080" height="1350"><img class="fig" src="../ex/I02_2327_20180307.png" width="1600" height="1000" loading="lazy" alt="成功例 2：國巨 2018-03-07"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I02_2327_20180307_m.png" width="1080" height="1440"><img class="fig" src="../ex/I02_2327_20180307.png" width="1600" height="1000" loading="lazy" alt="成功例 2：國巨 2018-03-07"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>+27.0%</dd></div><div><dt>外資近 20 日</dt><dd>−5,134 張</dd></div><div><dt>投信近 20 日</dt><dd>−49 張</dd></div><div><dt>融資近 20 日</dt><dd>+28.2%</dd></div><div><dt>最新月營收年增</dt><dd>+34.3%</dd></div><div><dt>近四季 EPS</dt><dd>11.61 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>−5,134 張</dd></div><div><dt>投信近 20 日</dt><dd>−49 張</dd></div><div><dt>融資近 20 日</dt><dd>+28.2%</dd></div><div><dt>最新月營收年增</dt><dd>+34.3%</dd></div><div><dt>近四季 EPS</dt><dd>11.61 元</dd></div>  </dl>
 <p class="note">訊號當天短期 EMA 向上穿越長期 EMA，且股價維持在 60 日均線之上。背景欄顯示外資與投信同期皆賣超，融資明顯增加，最新營收年增偏高。後續漲勢延續，顯示價格趨勢與營收成長仍有支撐，但融資快速增加也代表波動風險不低。</p></figure>
-<figure class="example fail">
+<figure class="example fail" id="fail1">
   <figcaption>
-    <span class="tag">失靈例</span>
-    <strong>南亞 1303</strong>　訊號日 2024-05-06
+    <span class="who"><span class="tag">失靈例</span><strong>南亞 1303</strong><small>訊號日 2024-05-06</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>−10.3%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/I02_1303_20240506_m.png" width="1080" height="1350"><img class="fig" src="../ex/I02_1303_20240506.png" width="1600" height="1000" loading="lazy" alt="失靈例：南亞 2024-05-06"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I02_1303_20240506_m.png" width="1080" height="1440"><img class="fig" src="../ex/I02_1303_20240506.png" width="1600" height="1000" loading="lazy" alt="失靈例：南亞 2024-05-06"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>−10.3%</dd></div><div><dt>外資近 20 日</dt><dd>+10,177 張</dd></div><div><dt>投信近 20 日</dt><dd>−1,128 張</dd></div><div><dt>融資近 20 日</dt><dd>+0.3%</dd></div><div><dt>最新月營收年增</dt><dd>−8.9%</dd></div><div><dt>近四季 EPS</dt><dd>0.80 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>+10,177 張</dd></div><div><dt>投信近 20 日</dt><dd>−1,128 張</dd></div><div><dt>融資近 20 日</dt><dd>+0.3%</dd></div><div><dt>最新月營收年增</dt><dd>−8.9%</dd></div><div><dt>近四季 EPS</dt><dd>0.80 元</dd></div>  </dl>
 <p class="note">型態出現時同樣符合短期 EMA 上穿長期 EMA、長期 EMA 上彎與站上 60 日均線。背景欄顯示外資買超、投信賣超、融資幾乎持平，但最新營收年減且近四季獲利偏低。交叉後不久短期 EMA 又下穿長期 EMA，走勢轉弱；教訓是短線交叉即使搭配法人買超，也要留意營收與反轉訊號。</p></figure>
 
   </section>

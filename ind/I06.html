@@ -25,7 +25,7 @@
   <p class="crumb"><a href="index.html">技術指標</a> › I06</p>
   <h1>MACD</h1>
   <p class="lead">比較快慢均線的距離與變化，觀察趨勢與動能。</p>
-  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I06_m.png" width="1080" height="1350"><img class="fig" src="../img/I06.png" width="1600" height="1000" loading="lazy" alt="MACD 示意圖"></picture>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I06_m.png" width="1080" height="1440"><img class="fig" src="../img/I06.png" width="1600" height="1000" fetchpriority="high" alt="MACD 示意圖"></picture>
     <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
   <section><h2>是什麼</h2><p>MACD 是用兩條不同速度的指數移動平均線比較價格變化的指標，常用來看趨勢方向與動能有沒有加快或減弱。</p>
 <p>它主要包含 DIF、訊號線與柱狀體。DIF 反映快慢均線的距離，訊號線是 DIF 的平滑線，柱狀體則顯示兩者之間的差距。</p>
@@ -40,40 +40,44 @@
 <p>正柱變長表示上漲動能相對擴大，正柱縮短只是動能放慢，股價仍可能繼續上漲。負柱絕對值縮小也只代表跌勢減速，不等於已經轉多。</p>
 <p>兩線都在零軸上方後出現向下交叉，常可視為上升趨勢中的回檔觀察；兩線都在零軸下方的向上交叉，則可能只是下跌趨勢裡的短暫反彈。</p>
 </section>
-  <section><h2>常見誤解與失靈</h2><p>零軸附近常會反覆交叉，盤整股容易出現一連串假訊號。只看一次交叉，容易把震盪誤認成新趨勢。</p>
-<p>MACD 和均線都由價格算出來，兩者同時轉強不是兩份互不相關的證據。搭配成交量、價格高低點與整體市場環境，較能看出訊號品質。</p>
-<p>看到正柱縮短就判定股價必跌，是把動能減弱誤當成價格反轉。柱狀體先變化，價格方向未必會立刻改變。</p>
-<p>背離只能提醒趨勢可能變弱，不能預告確切轉折日。若價格仍持續創高或創低，過早把背離當成結論容易錯過趨勢延續。</p>
+<section class="tip">
+  <div class="tip-head"><img src="../img/home/k.png" width="56" height="56" loading="lazy" alt=""><h2>常見誤解與失靈</h2></div>
+  <ul><li>零軸附近常會反覆交叉，盤整股容易出現一連串假訊號。只看一次交叉，容易把震盪誤認成新趨勢。</li><li>MACD 和均線都由價格算出來，兩者同時轉強不是兩份互不相關的證據。搭配成交量、價格高低點與整體市場環境，較能看出訊號品質。</li><li>看到正柱縮短就判定股價必跌，是把動能減弱誤當成價格反轉。柱狀體先變化，價格方向未必會立刻改變。</li><li>背離只能提醒趨勢可能變弱，不能預告確切轉折日。若價格仍持續創高或創低，過早把背離當成結論容易錯過趨勢延續。</li></ul>
 </section>
   <section class="examples">
     <h2>台股真實例子</h2>
     <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
-    <figure class="example ok">
+    <ul class="cmp" aria-label="實例結果比較">
+  <li class="ok"><a href="#success1"><span class="tag">成功例 1</span><span class="who">台積電</span><b>+18.5%</b></a></li>
+  <li class="ok"><a href="#success2"><span class="tag">成功例 2</span><span class="who">欣興</span><b>+43.5%</b></a></li>
+  <li class="fail"><a href="#fail1"><span class="tag">失靈例</span><span class="who">南亞</span><b>−17.6%</b></a></li>
+</ul>
+<figure class="example ok" id="success1">
   <figcaption>
-    <span class="tag">成功例 1</span>
-    <strong>台積電 2330</strong>　訊號日 2025-09-09
+    <span class="who"><span class="tag">成功例 1</span><strong>台積電 2330</strong><small>訊號日 2025-09-09</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>+18.5%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/I06_2330_20250909_m.png" width="1080" height="1350"><img class="fig" src="../ex/I06_2330_20250909.png" width="1600" height="1000" loading="lazy" alt="成功例 1：台積電 2025-09-09"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I06_2330_20250909_m.png" width="1080" height="1440"><img class="fig" src="../ex/I06_2330_20250909.png" width="1600" height="1000" loading="lazy" alt="成功例 1：台積電 2025-09-09"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>+18.5%</dd></div><div><dt>外資近 20 日</dt><dd>+5,359 張</dd></div><div><dt>投信近 20 日</dt><dd>−1,272 張</dd></div><div><dt>融資近 20 日</dt><dd>−4.4%</dd></div><div><dt>最新月營收年增</dt><dd>+25.8%</dd></div><div><dt>近四季 EPS</dt><dd>56.31 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>+5,359 張</dd></div><div><dt>投信近 20 日</dt><dd>−1,272 張</dd></div><div><dt>融資近 20 日</dt><dd>−4.4%</dd></div><div><dt>最新月營收年增</dt><dd>+25.8%</dd></div><div><dt>近四季 EPS</dt><dd>56.31 元</dd></div>  </dl>
 <p class="note">零軸上方的 DIF 向上穿過訊號線，收盤也維持在 60 日均線之上，原本的多頭結構沒有被破壞。外資同期小幅買超、投信賣超，融資餘額下降，最新月營收年增超過兩成。後續走強顯示這次交叉與既有趨勢一致，但籌碼並非完全同向。</p></figure>
-<figure class="example ok">
+<figure class="example ok" id="success2">
   <figcaption>
-    <span class="tag">成功例 2</span>
-    <strong>欣興 3037</strong>　訊號日 2019-03-14
+    <span class="who"><span class="tag">成功例 2</span><strong>欣興 3037</strong><small>訊號日 2019-03-14</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>+43.5%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/I06_3037_20190314_m.png" width="1080" height="1350"><img class="fig" src="../ex/I06_3037_20190314.png" width="1600" height="1000" loading="lazy" alt="成功例 2：欣興 2019-03-14"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I06_3037_20190314_m.png" width="1080" height="1440"><img class="fig" src="../ex/I06_3037_20190314.png" width="1600" height="1000" loading="lazy" alt="成功例 2：欣興 2019-03-14"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>+43.5%</dd></div><div><dt>外資近 20 日</dt><dd>−4,105 張</dd></div><div><dt>投信近 20 日</dt><dd>+10,633 張</dd></div><div><dt>融資近 20 日</dt><dd>+8.9%</dd></div><div><dt>最新月營收年增</dt><dd>+4.4%</dd></div><div><dt>近四季 EPS</dt><dd>1.19 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>−4,105 張</dd></div><div><dt>投信近 20 日</dt><dd>+10,633 張</dd></div><div><dt>融資近 20 日</dt><dd>+8.9%</dd></div><div><dt>最新月營收年增</dt><dd>+4.4%</dd></div><div><dt>近四季 EPS</dt><dd>1.19 元</dd></div>  </dl>
 <p class="note">DIF 與訊號線都在零軸上方交叉，柱狀體由負轉正，反映短期動能重新增溫。投信同期明顯買超，但外資賣超、融資增加，最新月營收年增幅度不高。後續上漲說明價格趨勢與部分法人動向較有支持，也提醒籌碼分歧時不能只看單一數字。</p></figure>
-<figure class="example fail">
+<figure class="example fail" id="fail1">
   <figcaption>
-    <span class="tag">失靈例</span>
-    <strong>南亞 1303</strong>　訊號日 2026-02-24
+    <span class="who"><span class="tag">失靈例</span><strong>南亞 1303</strong><small>訊號日 2026-02-24</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>−17.6%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/I06_1303_20260224_m.png" width="1080" height="1350"><img class="fig" src="../ex/I06_1303_20260224.png" width="1600" height="1000" loading="lazy" alt="失靈例：南亞 2026-02-24"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I06_1303_20260224_m.png" width="1080" height="1440"><img class="fig" src="../ex/I06_1303_20260224.png" width="1600" height="1000" loading="lazy" alt="失靈例：南亞 2026-02-24"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>−17.6%</dd></div><div><dt>外資近 20 日</dt><dd>+156,928 張</dd></div><div><dt>投信近 20 日</dt><dd>+16,261 張</dd></div><div><dt>融資近 20 日</dt><dd>−13.6%</dd></div><div><dt>最新月營收年增</dt><dd>+11.8%</dd></div><div><dt>近四季 EPS</dt><dd>-0.01 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>+156,928 張</dd></div><div><dt>投信近 20 日</dt><dd>+16,261 張</dd></div><div><dt>融資近 20 日</dt><dd>−13.6%</dd></div><div><dt>最新月營收年增</dt><dd>+11.8%</dd></div><div><dt>近四季 EPS</dt><dd>-0.01 元</dd></div>  </dl>
 <p class="note">零軸上方的向上交叉出現時，外資與投信同期都大幅買超，融資餘額則下降。雖然最新月營收仍有年增，近四季 EPS 合計卻是負值，交叉後不久柱狀體又回到負值。這個例子提醒讀者，零軸上交叉仍可能失靈，應持續確認動能是否延續與基本面是否出現壓力。</p></figure>
 
   </section>

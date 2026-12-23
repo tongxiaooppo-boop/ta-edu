@@ -25,7 +25,7 @@
   <p class="crumb"><a href="index.html">技術指標</a> › I08</p>
   <h1>成交量與均量</h1>
   <p class="lead">成交量看交易熱度，均量用來比較今天的量是否明顯放大。</p>
-  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I08_m.png" width="1080" height="1350"><img class="fig" src="../img/I08.png" width="1600" height="1000" loading="lazy" alt="成交量與均量 示意圖"></picture>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I08_m.png" width="1080" height="1440"><img class="fig" src="../img/I08.png" width="1600" height="1000" fetchpriority="high" alt="成交量與均量 示意圖"></picture>
     <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
   <section><h2>是什麼</h2><p>成交量是某個交易日成交的股數或張數，反映當天市場有多少交易活動；均量則是把最近幾天的成交量平均後，當作平常水準。</p>
 <p>每筆成交都有買方與賣方，量變大只代表交易更熱絡，不能單靠成交量判斷多空方向或交易者身分。</p>
@@ -38,39 +38,44 @@
 <p>回檔時量縮可能是交易降溫，也可能是承接不足。價格是否守住原本區間或重要低點，比量縮本身更值得觀察。</p>
 <p>高檔出現大量 K 棒時，可把該根 K 棒的高低點當作後續觀察座標。價格先突破哪一端，才能提供較明確的方向資訊。</p>
 </section>
-  <section><h2>常見誤解與失靈</h2><p>放量上漲不等於特定人正在進貨，公開價量資料無法辨識買賣雙方的身分與意圖。</p>
-<p>相對前一天成交量增加 2 倍，和相對前一日 5 日均量增加 2 倍是不同條件，解讀前要先確認比較基準。</p>
-<p>低流動性股票可能因少數成交就出現很高的量比，這類倍數未必有代表性，還要留意成交值與價格位置。</p>
+<section class="tip">
+  <div class="tip-head"><img src="../img/home/k.png" width="56" height="56" loading="lazy" alt=""><h2>常見誤解與失靈</h2></div>
+  <ul><li>放量上漲不等於特定人正在進貨，公開價量資料無法辨識買賣雙方的身分與意圖。</li><li>相對前一天成交量增加 2 倍，和相對前一日 5 日均量增加 2 倍是不同條件，解讀前要先確認比較基準。</li><li>低流動性股票可能因少數成交就出現很高的量比，這類倍數未必有代表性，還要留意成交值與價格位置。</li></ul>
 </section>
   <section class="examples">
     <h2>台股真實例子</h2>
     <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
-    <figure class="example ok">
+    <ul class="cmp" aria-label="實例結果比較">
+  <li class="ok"><a href="#success1"><span class="tag">成功例 1</span><span class="who">聯發科</span><b>+17.3%</b></a></li>
+  <li class="ok"><a href="#success2"><span class="tag">成功例 2</span><span class="who">欣興</span><b>+26.7%</b></a></li>
+  <li class="fail"><a href="#fail1"><span class="tag">失靈例</span><span class="who">鴻海</span><b>−11.8%</b></a></li>
+</ul>
+<figure class="example ok" id="success1">
   <figcaption>
-    <span class="tag">成功例 1</span>
-    <strong>聯發科 2454</strong>　訊號日 2020-06-19
+    <span class="who"><span class="tag">成功例 1</span><strong>聯發科 2454</strong><small>訊號日 2020-06-19</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>+17.3%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/I08_2454_20200619_m.png" width="1080" height="1350"><img class="fig" src="../ex/I08_2454_20200619.png" width="1600" height="1000" loading="lazy" alt="成功例 1：聯發科 2020-06-19"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I08_2454_20200619_m.png" width="1080" height="1440"><img class="fig" src="../ex/I08_2454_20200619.png" width="1600" height="1000" loading="lazy" alt="成功例 1：聯發科 2020-06-19"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>+17.3%</dd></div><div><dt>外資近 20 日</dt><dd>+25,720 張</dd></div><div><dt>投信近 20 日</dt><dd>+4,446 張</dd></div><div><dt>融資近 20 日</dt><dd>+18.6%</dd></div><div><dt>最新月營收年增</dt><dd>+13.9%</dd></div><div><dt>近四季 EPS</dt><dd>16.16 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>+25,720 張</dd></div><div><dt>投信近 20 日</dt><dd>+4,446 張</dd></div><div><dt>融資近 20 日</dt><dd>+18.6%</dd></div><div><dt>最新月營收年增</dt><dd>+13.9%</dd></div><div><dt>近四季 EPS</dt><dd>16.16 元</dd></div>  </dl>
 <p class="note">訊號日收紅突破近 20 日高點，成交量明顯高於截至前一天的 5 日均量。外資與投信在此前 20 日都買超，融資餘額增加，最新月營收年增為正。訊號後 20 個交易日收盤報酬達本站成功門檻，籌碼與營收數字則是同期背景。</p></figure>
-<figure class="example ok">
+<figure class="example ok" id="success2">
   <figcaption>
-    <span class="tag">成功例 2</span>
-    <strong>欣興 3037</strong>　訊號日 2019-03-04
+    <span class="who"><span class="tag">成功例 2</span><strong>欣興 3037</strong><small>訊號日 2019-03-04</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>+26.7%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/I08_3037_20190304_m.png" width="1080" height="1350"><img class="fig" src="../ex/I08_3037_20190304.png" width="1600" height="1000" loading="lazy" alt="成功例 2：欣興 2019-03-04"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I08_3037_20190304_m.png" width="1080" height="1440"><img class="fig" src="../ex/I08_3037_20190304.png" width="1600" height="1000" loading="lazy" alt="成功例 2：欣興 2019-03-04"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>+26.7%</dd></div><div><dt>外資近 20 日</dt><dd>+20,161 張</dd></div><div><dt>投信近 20 日</dt><dd>+9,179 張</dd></div><div><dt>融資近 20 日</dt><dd>−19.4%</dd></div><div><dt>最新月營收年增</dt><dd>−0.4%</dd></div><div><dt>近四季 EPS</dt><dd>1.19 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>+20,161 張</dd></div><div><dt>投信近 20 日</dt><dd>+9,179 張</dd></div><div><dt>融資近 20 日</dt><dd>−19.4%</dd></div><div><dt>最新月營收年增</dt><dd>−0.4%</dd></div><div><dt>近四季 EPS</dt><dd>1.19 元</dd></div>  </dl>
 <p class="note">訊號日以放量收紅突破近期高點，成交值在市場中相對活躍。外資與投信在此前 20 日皆買超，融資餘額下降，最新月營收年增接近平盤且略為負值。訊號後 20 個交易日收盤報酬達本站成功門檻，法人買超與融資減少僅反映當時背景。</p></figure>
-<figure class="example fail">
+<figure class="example fail" id="fail1">
   <figcaption>
-    <span class="tag">失靈例</span>
-    <strong>鴻海 2317</strong>　訊號日 2018-06-07
+    <span class="who"><span class="tag">失靈例</span><strong>鴻海 2317</strong><small>訊號日 2018-06-07</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>−11.8%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/I08_2317_20180607_m.png" width="1080" height="1350"><img class="fig" src="../ex/I08_2317_20180607.png" width="1600" height="1000" loading="lazy" alt="失靈例：鴻海 2018-06-07"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I08_2317_20180607_m.png" width="1080" height="1440"><img class="fig" src="../ex/I08_2317_20180607.png" width="1600" height="1000" loading="lazy" alt="失靈例：鴻海 2018-06-07"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>−11.8%</dd></div><div><dt>外資近 20 日</dt><dd>+98,716 張</dd></div><div><dt>投信近 20 日</dt><dd>+1,641 張</dd></div><div><dt>融資近 20 日</dt><dd>+2.9%</dd></div><div><dt>最新月營收年增</dt><dd>+6.6%</dd></div><div><dt>近四季 EPS</dt><dd>7.77 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>+98,716 張</dd></div><div><dt>投信近 20 日</dt><dd>+1,641 張</dd></div><div><dt>融資近 20 日</dt><dd>+2.9%</dd></div><div><dt>最新月營收年增</dt><dd>+6.6%</dd></div><div><dt>近四季 EPS</dt><dd>7.77 元</dd></div>  </dl>
 <p class="note">訊號日同樣出現收紅突破，成交量達截至前一天 5 日均量的 2 倍以上。外資與投信在此前 20 日偏買超，融資小幅增加，最新月營收年增為正。隔天收盤跌破訊號日最低價，且 20 個交易日收盤報酬符合本站失靈條件；這提醒讀者，放量突破不等於訊號已獲確認。</p></figure>
 
   </section>

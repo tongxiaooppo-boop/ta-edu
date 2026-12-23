@@ -25,7 +25,7 @@
   <p class="crumb"><a href="index.html">K 線型態</a> › P18</p>
   <h1>假突破／假跌破</h1>
   <p class="lead">價格越過箱體邊界後又快速收回，可能表示原本的突破或跌破失敗。</p>
-  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/P18_m.png" width="1080" height="1350"><img class="fig" src="../img/P18.png" width="1600" height="1000" loading="lazy" alt="假突破／假跌破 示意圖"></picture>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/P18_m.png" width="1080" height="1440"><img class="fig" src="../img/P18.png" width="1600" height="1000" fetchpriority="high" alt="假突破／假跌破 示意圖"></picture>
     <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
   <section><h2>是什麼</h2><p>假突破是收盤越過箱頂或前高後，短時間內又回到區間內，原本偏強的突破訊號因此打折。</p>
 <p>假跌破則是收盤跌出箱底或前低後，很快收回區間，原本偏弱的跌破訊號沒有延續。</p>
@@ -41,40 +41,44 @@
 <p>可搭配成交量、均線方向與大盤狀態一起觀察。收回區間只是型態出現，是否朝反方向發展仍要由後續價格確認。</p>
 <p>回頭檢驗時，假突破可把越界期間最高價上方 0.5% 當成失效參考；假跌破則把最低價下方 0.5% 當成失效參考。</p>
 </section>
-  <section><h2>常見誤解與失靈</h2><p>箱頂與箱底畫得太主觀時，同一段走勢可能被判成不同型態。關卡不清楚，假突破或假跌破的判讀也會失去意義。</p>
-<p>價格收回區間不一定代表反轉，有時只是回測邊界，之後仍可能再往原本越界方向移動。</p>
-<p>成交量放大只能增加觀察線索，不能單獨證明型態成立。量能也可能只是反映當天波動變大。</p>
-<p>底部假跌破常被社群常見說法稱為洗盤，但只靠價格與成交量，無法證明特定交易者的意圖。</p>
+<section class="tip">
+  <div class="tip-head"><img src="../img/home/k.png" width="56" height="56" loading="lazy" alt=""><h2>常見誤解與失靈</h2></div>
+  <ul><li>箱頂與箱底畫得太主觀時，同一段走勢可能被判成不同型態。關卡不清楚，假突破或假跌破的判讀也會失去意義。</li><li>價格收回區間不一定代表反轉，有時只是回測邊界，之後仍可能再往原本越界方向移動。</li><li>成交量放大只能增加觀察線索，不能單獨證明型態成立。量能也可能只是反映當天波動變大。</li><li>底部假跌破常被社群常見說法稱為洗盤，但只靠價格與成交量，無法證明特定交易者的意圖。</li></ul>
 </section>
   <section class="examples">
     <h2>台股真實例子</h2>
     <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
-    <figure class="example ok">
+    <ul class="cmp" aria-label="實例結果比較">
+  <li class="ok"><a href="#success1"><span class="tag">成功例 1</span><span class="who">創意</span><b>+27.5%</b></a></li>
+  <li class="ok"><a href="#success2"><span class="tag">成功例 2</span><span class="who">友達</span><b>+10.4%</b></a></li>
+  <li class="fail"><a href="#fail1"><span class="tag">失靈例</span><span class="who">台光電</span><b>+14.9%</b></a></li>
+</ul>
+<figure class="example ok" id="success1">
   <figcaption>
-    <span class="tag">成功例 1</span>
-    <strong>創意 3443</strong>　訊號日 2020-11-03
+    <span class="who"><span class="tag">成功例 1</span><strong>創意 3443</strong><small>訊號日 2020-11-03</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>+27.5%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/P18_3443_20201103_m.png" width="1080" height="1350"><img class="fig" src="../ex/P18_3443_20201103.png" width="1600" height="1000" loading="lazy" alt="成功例 1：創意 2020-11-03"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/P18_3443_20201103_m.png" width="1080" height="1440"><img class="fig" src="../ex/P18_3443_20201103.png" width="1600" height="1000" loading="lazy" alt="成功例 1：創意 2020-11-03"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>+27.5%</dd></div><div><dt>外資近 20 日</dt><dd>−784 張</dd></div><div><dt>投信近 20 日</dt><dd>+394 張</dd></div><div><dt>融資近 20 日</dt><dd>+0.5%</dd></div><div><dt>最新月營收年增</dt><dd>+86.1%</dd></div><div><dt>近四季 EPS</dt><dd>3.83 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>−784 張</dd></div><div><dt>投信近 20 日</dt><dd>+394 張</dd></div><div><dt>融資近 20 日</dt><dd>+0.5%</dd></div><div><dt>最新月營收年增</dt><dd>+86.1%</dd></div><div><dt>近四季 EPS</dt><dd>3.83 元</dd></div>  </dl>
 <p class="note">股價跌破箱底後 1 日內收回區間，形成假跌破，本站判定其後先達到看漲 6% 的目標。外資近 20 日小幅賣超、投信小幅買超，融資約增加 0.5%，最新月營收年增逾 80%。訊號後 20 日與 60 日收盤報酬都為正，這次型態符合本站成功口徑。</p></figure>
-<figure class="example ok">
+<figure class="example ok" id="success2">
   <figcaption>
-    <span class="tag">成功例 2</span>
-    <strong>友達 2409</strong>　訊號日 2018-06-29
+    <span class="who"><span class="tag">成功例 2</span><strong>友達 2409</strong><small>訊號日 2018-06-29</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>+10.4%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/P18_2409_20180629_m.png" width="1080" height="1350"><img class="fig" src="../ex/P18_2409_20180629.png" width="1600" height="1000" loading="lazy" alt="成功例 2：友達 2018-06-29"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/P18_2409_20180629_m.png" width="1080" height="1440"><img class="fig" src="../ex/P18_2409_20180629.png" width="1600" height="1000" loading="lazy" alt="成功例 2：友達 2018-06-29"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>+10.4%</dd></div><div><dt>外資近 20 日</dt><dd>−202,414 張</dd></div><div><dt>投信近 20 日</dt><dd>−10,162 張</dd></div><div><dt>融資近 20 日</dt><dd>−4.9%</dd></div><div><dt>最新月營收年增</dt><dd>−8.3%</dd></div><div><dt>近四季 EPS</dt><dd>2.82 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>−202,414 張</dd></div><div><dt>投信近 20 日</dt><dd>−10,162 張</dd></div><div><dt>融資近 20 日</dt><dd>−4.9%</dd></div><div><dt>最新月營收年增</dt><dd>−8.3%</dd></div><div><dt>近四季 EPS</dt><dd>2.82 元</dd></div>  </dl>
 <p class="note">股價跌出箱底後 1 日內收回，形成假跌破，本站判定其後先達到看漲 6% 的目標。外資近 20 日大幅賣超、投信也賣超，融資約減少 5%，最新月營收年減約 8%。訊號後 20 日與 60 日收盤報酬都為正，顯示價格型態的結果不必然與當時籌碼或營收方向一致。</p></figure>
-<figure class="example fail">
+<figure class="example fail" id="fail1">
   <figcaption>
-    <span class="tag">失靈例</span>
-    <strong>台光電 2383</strong>　訊號日 2016-12-21
+    <span class="who"><span class="tag">失靈例</span><strong>台光電 2383</strong><small>訊號日 2016-12-21</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>+14.9%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/P18_2383_20161221_m.png" width="1080" height="1350"><img class="fig" src="../ex/P18_2383_20161221.png" width="1600" height="1000" loading="lazy" alt="失靈例：台光電 2016-12-21"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/P18_2383_20161221_m.png" width="1080" height="1440"><img class="fig" src="../ex/P18_2383_20161221.png" width="1600" height="1000" loading="lazy" alt="失靈例：台光電 2016-12-21"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>+14.9%</dd></div><div><dt>外資近 20 日</dt><dd>−4,616 張</dd></div><div><dt>投信近 20 日</dt><dd>−513 張</dd></div><div><dt>融資近 20 日</dt><dd>+0.6%</dd></div><div><dt>最新月營收年增</dt><dd>+30.1%</dd></div><div><dt>近四季 EPS</dt><dd>8.10 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>−4,616 張</dd></div><div><dt>投信近 20 日</dt><dd>−513 張</dd></div><div><dt>融資近 20 日</dt><dd>+0.6%</dd></div><div><dt>最新月營收年增</dt><dd>+30.1%</dd></div><div><dt>近四季 EPS</dt><dd>8.10 元</dd></div>  </dl>
 <p class="note">股價越過箱頂後 1 日內收回，形成看跌的假突破訊號，但在 15 日評估中先越過上方防守線，因此判定失靈。外資近 20 日約賣超 4,600 張、投信約賣超 500 張，融資約增加 0.6%，最新月營收年增約 30%。訊號後 20 日與 60 日收盤報酬都為正，讀者可學到收回箱內不等於下跌一定會成真。</p></figure>
 
   </section>

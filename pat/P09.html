@@ -25,7 +25,7 @@
   <p class="crumb"><a href="index.html">K 線型態</a> › P09</p>
   <h1>下跌連三黑</h1>
   <p class="lead">連續三根黑 K 且收盤遞低，用來觀察短線空方是否延續。</p>
-  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/P09_m.png" width="1080" height="1350"><img class="fig" src="../img/P09.png" width="1600" height="1000" loading="lazy" alt="下跌連三黑 示意圖"></picture>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/P09_m.png" width="1080" height="1440"><img class="fig" src="../img/P09.png" width="1600" height="1000" fetchpriority="high" alt="下跌連三黑 示意圖"></picture>
     <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
   <section><h2>是什麼</h2><p>下跌連三黑是由三根連續黑 K 組成，三天的收盤價一天比一天低。</p>
 <p>它表示賣方連續幾天在收盤時占優勢，常用來觀察原本偏弱的走勢是否延續，但不代表之後一定會下跌。</p>
@@ -39,39 +39,44 @@
 <p>三根實體愈完整、收盤愈接近當日低點，代表當天賣方壓低收盤的力道較明顯。反過來說，長下影線較多時，不能只用黑 K 數量判斷。</p>
 <p>這個型態放在均線下彎、價格原本走弱的背景中較容易理解。若已經連續急跌一段才出現，則要留意可能只是賣壓集中釋放。</p>
 </section>
-  <section><h2>常見誤解與失靈</h2><p>連三黑只描述短期收盤連續走低，無法保證跌幅、下跌時間或長期方向。</p>
-<p>沒有爆量不代表型態一定無效，爆量也不必然表示空方更強。量能仍要搭配位置、趨勢與籌碼變化一起看。</p>
-<p>急跌末段若出現三根帶長下影的黑 K，可能與典型的空方延續訊號不同。只看顏色而忽略影線，容易把低檔震盪誤認成續跌。</p>
+<section class="tip">
+  <div class="tip-head"><img src="../img/home/k.png" width="56" height="56" loading="lazy" alt=""><h2>常見誤解與失靈</h2></div>
+  <ul><li>連三黑只描述短期收盤連續走低，無法保證跌幅、下跌時間或長期方向。</li><li>沒有爆量不代表型態一定無效，爆量也不必然表示空方更強。量能仍要搭配位置、趨勢與籌碼變化一起看。</li><li>急跌末段若出現三根帶長下影的黑 K，可能與典型的空方延續訊號不同。只看顏色而忽略影線，容易把低檔震盪誤認成續跌。</li></ul>
 </section>
   <section class="examples">
     <h2>台股真實例子</h2>
     <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
-    <figure class="example ok">
+    <ul class="cmp" aria-label="實例結果比較">
+  <li class="ok"><a href="#success1"><span class="tag">成功例 1</span><span class="who">南電</span><b>−10.8%</b></a></li>
+  <li class="ok"><a href="#success2"><span class="tag">成功例 2</span><span class="who">創意</span><b>−32.6%</b></a></li>
+  <li class="fail"><a href="#fail1"><span class="tag">失靈例</span><span class="who">奇鋐</span><b>+31.4%</b></a></li>
+</ul>
+<figure class="example ok" id="success1">
   <figcaption>
-    <span class="tag">成功例 1</span>
-    <strong>南電 8046</strong>　訊號日 2021-04-07
+    <span class="who"><span class="tag">成功例 1</span><strong>南電 8046</strong><small>訊號日 2021-04-07</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>−10.8%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/P09_8046_20210407_m.png" width="1080" height="1350"><img class="fig" src="../ex/P09_8046_20210407.png" width="1600" height="1000" loading="lazy" alt="成功例 1：南電 2021-04-07"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/P09_8046_20210407_m.png" width="1080" height="1440"><img class="fig" src="../ex/P09_8046_20210407.png" width="1600" height="1000" loading="lazy" alt="成功例 1：南電 2021-04-07"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>−10.8%</dd></div><div><dt>外資近 20 日</dt><dd>+2,411 張</dd></div><div><dt>投信近 20 日</dt><dd>−2,303 張</dd></div><div><dt>融資近 20 日</dt><dd>+4.7%</dd></div><div><dt>最新月營收年增</dt><dd>+30.6%</dd></div><div><dt>近四季 EPS</dt><dd>5.67 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>+2,411 張</dd></div><div><dt>投信近 20 日</dt><dd>−2,303 張</dd></div><div><dt>融資近 20 日</dt><dd>+4.7%</dd></div><div><dt>最新月營收年增</dt><dd>+30.6%</dd></div><div><dt>近四季 EPS</dt><dd>5.67 元</dd></div>  </dl>
 <p class="note">當時連續三根黑 K 的收盤逐日降低，且每根實體與下影線都符合典型條件。外資同期買超、投信賣超，融資增加，最新月營收年增維持正成長。訊號後先達到本站的下跌目標，20 個交易日收盤仍低於訊號日，但 60 個交易日收盤轉為高於訊號日。</p></figure>
-<figure class="example ok">
+<figure class="example ok" id="success2">
   <figcaption>
-    <span class="tag">成功例 2</span>
-    <strong>創意 3443</strong>　訊號日 2018-09-12
+    <span class="who"><span class="tag">成功例 2</span><strong>創意 3443</strong><small>訊號日 2018-09-12</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>−32.6%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/P09_3443_20180912_m.png" width="1080" height="1350"><img class="fig" src="../ex/P09_3443_20180912.png" width="1600" height="1000" loading="lazy" alt="成功例 2：創意 2018-09-12"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/P09_3443_20180912_m.png" width="1080" height="1440"><img class="fig" src="../ex/P09_3443_20180912.png" width="1600" height="1000" loading="lazy" alt="成功例 2：創意 2018-09-12"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>−32.6%</dd></div><div><dt>外資近 20 日</dt><dd>+623 張</dd></div><div><dt>投信近 20 日</dt><dd>−1,613 張</dd></div><div><dt>融資近 20 日</dt><dd>−10.1%</dd></div><div><dt>最新月營收年增</dt><dd>+7.5%</dd></div><div><dt>近四季 EPS</dt><dd>7.24 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>+623 張</dd></div><div><dt>投信近 20 日</dt><dd>−1,613 張</dd></div><div><dt>融資近 20 日</dt><dd>−10.1%</dd></div><div><dt>最新月營收年增</dt><dd>+7.5%</dd></div><div><dt>近四季 EPS</dt><dd>7.24 元</dd></div>  </dl>
 <p class="note">當時出現三根實體明顯的黑 K，收盤連續下移，符合本站的典型連三黑條件。外資同期買超、投信賣超，融資明顯減少，最新月營收年增為正。訊號後先達到本站的下跌目標，20 與 60 個交易日收盤都低於訊號日。</p></figure>
-<figure class="example fail">
+<figure class="example fail" id="fail1">
   <figcaption>
-    <span class="tag">失靈例</span>
-    <strong>奇鋐 3017</strong>　訊號日 2026-01-19
+    <span class="who"><span class="tag">失靈例</span><strong>奇鋐 3017</strong><small>訊號日 2026-01-19</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>+31.4%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/P09_3017_20260119_m.png" width="1080" height="1350"><img class="fig" src="../ex/P09_3017_20260119.png" width="1600" height="1000" loading="lazy" alt="失靈例：奇鋐 2026-01-19"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/P09_3017_20260119_m.png" width="1080" height="1440"><img class="fig" src="../ex/P09_3017_20260119.png" width="1600" height="1000" loading="lazy" alt="失靈例：奇鋐 2026-01-19"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>+31.4%</dd></div><div><dt>外資近 20 日</dt><dd>+3,799 張</dd></div><div><dt>投信近 20 日</dt><dd>−7,318 張</dd></div><div><dt>融資近 20 日</dt><dd>−0.0%</dd></div><div><dt>最新月營收年增</dt><dd>+110.2%</dd></div><div><dt>近四季 EPS</dt><dd>38.28 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>+3,799 張</dd></div><div><dt>投信近 20 日</dt><dd>−7,318 張</dd></div><div><dt>融資近 20 日</dt><dd>−0.0%</dd></div><div><dt>最新月營收年增</dt><dd>+110.2%</dd></div><div><dt>近四季 EPS</dt><dd>38.28 元</dd></div>  </dl>
 <p class="note">訊號當下雖符合連續三根黑 K、收盤逐日降低的條件，但後續先向上越過防守線而失靈。外資同期大幅買超、投信大幅賣超，融資幾乎沒有變化，最新月營收年增很高。訊號後 20 與 60 個交易日收盤都上漲，提醒讀者連三黑出現後仍要以防守線檢驗，而非把型態當成必然下跌。</p></figure>
 
   </section>

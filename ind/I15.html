@@ -25,7 +25,7 @@
   <p class="crumb"><a href="index.html">技術指標</a> › I15</p>
   <h1>量價背離</h1>
   <p class="lead">價格與成交量不同步時，可能提醒趨勢動能正在改變。</p>
-  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I15_m.png" width="1080" height="1350"><img class="fig" src="../img/I15.png" width="1600" height="1000" loading="lazy" alt="量價背離 示意圖"></picture>
+  <figure class="diagram"><picture><source media="(max-width: 640px)" srcset="../img/I15_m.png" width="1080" height="1440"><img class="fig" src="../img/I15.png" width="1600" height="1000" fetchpriority="high" alt="量價背離 示意圖"></picture>
     <figcaption>示意圖（理想化，非真實走勢）</figcaption></figure>
   <section><h2>是什麼</h2><p><strong>量價背離</strong>是股價走勢與成交量變化沒有同步，例如價格創高，但交易量反而比前一次高點少。</p>
 <p>它不是單一數值指標，而是把不同時間點的價格與量能放在一起比較。背離通常是提醒訊號，不等於趨勢當天就會反轉。</p>
@@ -40,39 +40,44 @@
 <p>股價橫向整理但成交量增加，代表買賣雙方交換變多卻尚未分出方向，重點是之後帶量突破還是跌破。</p>
 <p>下跌時放量不一定只是賣壓，也可能有承接買盤；若放量後不再破低，和連續跌破低點的意義不同。</p>
 </section>
-  <section><h2>常見誤解與失靈</h2><p>量縮創高不一定是出貨。若市場賣壓很少，股價也可能在不大成交量下持續走高。</p>
-<p>只挑兩個剛好符合看法的高點，容易把事後走勢套進故事；比較前要先固定觀察區間與均量算法。</p>
-<p>背離出現後可能很快拉回，也可能隔很久才反應，單靠它無法判斷轉折的時間與幅度。</p>
+<section class="tip">
+  <div class="tip-head"><img src="../img/home/k.png" width="56" height="56" loading="lazy" alt=""><h2>常見誤解與失靈</h2></div>
+  <ul><li>量縮創高不一定是出貨。若市場賣壓很少，股價也可能在不大成交量下持續走高。</li><li>只挑兩個剛好符合看法的高點，容易把事後走勢套進故事；比較前要先固定觀察區間與均量算法。</li><li>背離出現後可能很快拉回，也可能隔很久才反應，單靠它無法判斷轉折的時間與幅度。</li></ul>
 </section>
   <section class="examples">
     <h2>台股真實例子</h2>
     <p class="hint">成敗以訊號後 20 個交易日的收盤報酬判定；背景欄為訊號日當時可得的籌碼與基本面。</p>
-    <figure class="example ok">
+    <ul class="cmp" aria-label="實例結果比較">
+  <li class="ok"><a href="#success1"><span class="tag">成功例 1</span><span class="who">南亞科</span><b>−15.5%</b></a></li>
+  <li class="ok"><a href="#success2"><span class="tag">成功例 2</span><span class="who">台達電</span><b>−15.8%</b></a></li>
+  <li class="fail"><a href="#fail1"><span class="tag">失靈例</span><span class="who">大立光</span><b>+20.8%</b></a></li>
+</ul>
+<figure class="example ok" id="success1">
   <figcaption>
-    <span class="tag">成功例 1</span>
-    <strong>南亞科 2408</strong>　訊號日 2021-04-01
+    <span class="who"><span class="tag">成功例 1</span><strong>南亞科 2408</strong><small>訊號日 2021-04-01</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>−15.5%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/I15_2408_20210401_m.png" width="1080" height="1350"><img class="fig" src="../ex/I15_2408_20210401.png" width="1600" height="1000" loading="lazy" alt="成功例 1：南亞科 2021-04-01"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I15_2408_20210401_m.png" width="1080" height="1440"><img class="fig" src="../ex/I15_2408_20210401.png" width="1600" height="1000" loading="lazy" alt="成功例 1：南亞科 2021-04-01"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>−15.5%</dd></div><div><dt>外資近 20 日</dt><dd>+14,029 張</dd></div><div><dt>投信近 20 日</dt><dd>+4,840 張</dd></div><div><dt>融資近 20 日</dt><dd>−1.4%</dd></div><div><dt>最新月營收年增</dt><dd>+26.9%</dd></div><div><dt>近四季 EPS</dt><dd>2.51 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>+14,029 張</dd></div><div><dt>投信近 20 日</dt><dd>+4,840 張</dd></div><div><dt>融資近 20 日</dt><dd>−1.4%</dd></div><div><dt>最新月營收年增</dt><dd>+26.9%</dd></div><div><dt>近四季 EPS</dt><dd>2.51 元</dd></div>  </dl>
 <p class="note">當時股價創下波段新高，但 5 日均量明顯低於前一次高點，顯示新高的交易熱度沒有同步增加。外資與投信同期偏買、營收年增也為正，不過融資略減，後續仍出現明顯拉回，說明偏多籌碼不一定能抵消量能轉弱。</p></figure>
-<figure class="example ok">
+<figure class="example ok" id="success2">
   <figcaption>
-    <span class="tag">成功例 2</span>
-    <strong>台達電 2308</strong>　訊號日 2025-10-27
+    <span class="who"><span class="tag">成功例 2</span><strong>台達電 2308</strong><small>訊號日 2025-10-27</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>−15.8%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/I15_2308_20251027_m.png" width="1080" height="1350"><img class="fig" src="../ex/I15_2308_20251027.png" width="1600" height="1000" loading="lazy" alt="成功例 2：台達電 2025-10-27"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I15_2308_20251027_m.png" width="1080" height="1440"><img class="fig" src="../ex/I15_2308_20251027.png" width="1600" height="1000" loading="lazy" alt="成功例 2：台達電 2025-10-27"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>−15.8%</dd></div><div><dt>外資近 20 日</dt><dd>−4,819 張</dd></div><div><dt>投信近 20 日</dt><dd>−3,618 張</dd></div><div><dt>融資近 20 日</dt><dd>+8.6%</dd></div><div><dt>最新月營收年增</dt><dd>+53.8%</dd></div><div><dt>近四季 EPS</dt><dd>16.82 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>−4,819 張</dd></div><div><dt>投信近 20 日</dt><dd>−3,618 張</dd></div><div><dt>融資近 20 日</dt><dd>+8.6%</dd></div><div><dt>最新月營收年增</dt><dd>+53.8%</dd></div><div><dt>近四季 EPS</dt><dd>16.82 元</dd></div>  </dl>
 <p class="note">訊號出現時股價站在短中期趨勢之上並創高，但均量縮到前高時的七成以下。外資與投信同期偏賣、融資增加，雖然營收年增表現強，後續仍先走弱，反映高檔缺量時籌碼變化值得留意。</p></figure>
-<figure class="example fail">
+<figure class="example fail" id="fail1">
   <figcaption>
-    <span class="tag">失靈例</span>
-    <strong>大立光 3008</strong>　訊號日 2023-11-20
+    <span class="who"><span class="tag">失靈例</span><strong>大立光 3008</strong><small>訊號日 2023-11-20</small></span>
+    <span class="res"><small>20 日後漲跌</small><b>+20.8%</b></span>
   </figcaption>
-  <picture><source media="(max-width: 640px)" srcset="../ex/I15_3008_20231120_m.png" width="1080" height="1350"><img class="fig" src="../ex/I15_3008_20231120.png" width="1600" height="1000" loading="lazy" alt="失靈例：大立光 2023-11-20"></picture>
+  <picture><source media="(max-width: 640px)" srcset="../ex/I15_3008_20231120_m.png" width="1080" height="1440"><img class="fig" src="../ex/I15_3008_20231120.png" width="1600" height="1000" loading="lazy" alt="失靈例：大立光 2023-11-20"></picture>
   <dl class="facts">
-<div><dt>20 日後漲跌</dt><dd>+20.8%</dd></div><div><dt>外資近 20 日</dt><dd>+1,143 張</dd></div><div><dt>投信近 20 日</dt><dd>−250 張</dd></div><div><dt>融資近 20 日</dt><dd>−1.6%</dd></div><div><dt>最新月營收年增</dt><dd>+21.4%</dd></div><div><dt>近四季 EPS</dt><dd>127.08 元</dd></div>  </dl>
+<div><dt>外資近 20 日</dt><dd>+1,143 張</dd></div><div><dt>投信近 20 日</dt><dd>−250 張</dd></div><div><dt>融資近 20 日</dt><dd>−1.6%</dd></div><div><dt>最新月營收年增</dt><dd>+21.4%</dd></div><div><dt>近四季 EPS</dt><dd>127.08 元</dd></div>  </dl>
 <p class="note">股價創高時同樣出現均量縮減，依規則屬於轉弱預警，但後續沒有下跌而是延續上行。外資同期偏買、融資略減，營收年增也為正，可能代表賣壓較少而非買盤退場；教訓是量縮背離只能當觀察點，不能直接當成反轉結論。</p></figure>
 
   </section>
